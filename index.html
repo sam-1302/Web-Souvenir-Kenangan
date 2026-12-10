@@ -4,8 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>Souvenir Kenangan</title>
-<meta name="description" content="Souvenir custom sesuai desainmu. Pesan lewat WhatsApp.">
+<title>Souvenir Kenangan | Souvenir Custom Sleman, Yogyakarta</title>
+<meta name="description" content="Souvenir custom di Sleman, Yogyakarta: mug, tumbler, totebag, payung, dan lainnya. Harga mulai Rp 1.000-an. Pesan lewat WhatsApp.">
+<link rel="canonical" href="https://souvenirkenangan.site/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Souvenir Kenangan">
+<meta property="og:title" content="Souvenir Kenangan | Souvenir Custom Sleman, Yogyakarta">
+<meta property="og:description" content="Souvenir custom di Sleman, Yogyakarta: mug, tumbler, totebag, payung, dan lainnya. Harga mulai Rp 1.000-an. Pesan lewat WhatsApp.">
+<meta property="og:url" content="https://souvenirkenangan.site/">
+<meta property="og:image" content="https://souvenirkenangan.site/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Souvenir Kenangan", "url": "https://souvenirkenangan.site/", "image": "https://souvenirkenangan.site/og-image.png", "logo": "https://souvenirkenangan.site/apple-touch-icon.png", "description": "Souvenir custom di Sleman, Yogyakarta: mug, tumbler, totebag, handbag, pouch, dompet, cardholder, payung, piring, mangkok, dan lainnya. Pesan lewat WhatsApp.", "telephone": "+6288239885773", "address": {"@type": "PostalAddress", "streetAddress": "Jl. Abu Bakar No.47A, RT.2/RW.38, Sembego, Maguwoharjo", "addressLocality": "Kecamatan Depok, Kabupaten Sleman", "addressRegion": "Daerah Istimewa Yogyakarta", "postalCode": "55282", "addressCountry": "ID"}, "hasMap": "https://maps.app.goo.gl/8vdTRAJRZkRD2Jua9", "sameAs": ["https://www.instagram.com/souvenirkenangan.id", "https://www.threads.com/@souvenirkenangan.id", "https://www.tiktok.com/@souvenir.kenangan"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,500;1,300&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
@@ -23,9 +36,11 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Figtree"
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
 .wrap{max-width:960px;margin:0 auto;padding:0 24px}
 nav.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .in{display:flex;justify-content:space-between;align-items:center;height:64px}
+nav .in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 12px;min-height:64px;padding-top:8px;padding-bottom:8px}
 .logo{font:500 22px "Newsreader",Georgia,serif;text-decoration:none;color:var(--gold-text)}
-.menu{display:flex;gap:22px;align-items:center}
+.menu{display:flex;gap:8px;align-items:center}
+.btn.sm{padding:9px 16px;font-size:14px}
+@media (max-width:420px){.logo{font-size:18px}.btn.sm{padding:8px 12px;font-size:13px}}
 .menu a{color:var(--muted);text-decoration:none;font-size:15px}
 .menu a:hover{color:var(--ink)}
 .btn{display:inline-block;background:var(--gold);color:var(--on-gold)!important;text-decoration:none;font-weight:500;font-size:15px;padding:12px 24px;border-radius:6px;border:1px solid var(--gold)}
@@ -77,6 +92,8 @@ h2{font:300 clamp(30px,5vw,40px)/1.1 "Newsreader",Georgia,serif;margin:0 0 8px;c
 .pay .an{display:block;color:var(--muted);font-size:14px;margin-bottom:12px}
 .pay button{font:inherit;font-size:14px;padding:8px 16px;border-radius:6px;border:1px solid var(--gold);background:transparent;color:var(--gold-text);cursor:pointer}
 .note{color:var(--muted);font-size:14px;margin:14px 0 0}
+.more-link{text-align:center;margin:18px 0 0}
+.more-link a{color:var(--gold-text);font-weight:500}
 .klien-grid{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px 24px;padding:24px 18px;border:1px solid var(--line);border-radius:12px;background:#fff}
 .klien-grid figure{margin:0;display:flex;align-items:center}
 .klien-grid img{display:block;height:38px;width:auto;max-width:120px;object-fit:contain}
@@ -112,7 +129,8 @@ dialog button{display:block;width:100%;padding:12px;background:none;color:var(--
   <div class="wrap in">
     <a class="logo" href="#" id="logo"></a>
     <div class="menu">
-      <a class="btn" id="waNav" href="#" target="_blank" rel="noopener">Katalog</a>
+      <a class="btn sm" href="katalog/">Katalog</a>
+      <a class="btn sm ghost" href="portofolio/">Portofolio</a>
     </div>
   </div>
 </nav>
@@ -185,6 +203,7 @@ dialog button{display:block;width:100%;padding:12px;background:none;color:var(--
       <div class="dots" id="dots"></div>
     </div>
     <div class="gallery" id="gallery"></div>
+    <p class="more-link"><a href="portofolio/">Lihat semua portofolio dan testimoni &rarr;</a></p>
   </section>
 
   <section id="pembayaran">
@@ -279,7 +298,6 @@ $("logo").textContent = CONFIG.nama;
 $("tagline").textContent = CONFIG.tagline;
 $("bio").textContent = CONFIG.bio;
 ["waHero","waBanner","waFab"].forEach(function(i){ $(i).href = wa; });
-$("waNav").href = "https://wa.me/" + CONFIG.wa + "?text=" + encodeURIComponent("Halo Souvenir Kenangan, saya mau lihat katalognya.");
 $("foot").textContent = "© " + new Date().getFullYear() + " " + CONFIG.nama;
 
 var ICONS = {
