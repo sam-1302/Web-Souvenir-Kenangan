@@ -10,7 +10,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#140d07">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Souvenir Kenangan">
@@ -19,14 +19,15 @@
 <meta property="og:url" content="https://souvenirkenangan.site/">
 <meta property="og:image" content="https://souvenirkenangan.site/og-image.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Souvenir Kenangan", "url": "https://souvenirkenangan.site/", "image": "https://souvenirkenangan.site/og-image.png", "logo": "https://souvenirkenangan.site/apple-touch-icon.png", "description": "Souvenir custom di Sleman, Yogyakarta: mug, tumbler, totebag, handbag, pouch, dompet, cardholder, payung, piring, mangkok, dan lainnya. Pesan lewat WhatsApp.", "telephone": "+6288239885773", "address": {"@type": "PostalAddress", "streetAddress": "Jl. Abu Bakar No.47A, RT.2/RW.38, Sembego, Maguwoharjo", "addressLocality": "Kecamatan Depok, Kabupaten Sleman", "addressRegion": "Daerah Istimewa Yogyakarta", "postalCode": "55282", "addressCountry": "ID"}, "hasMap": "https://maps.app.goo.gl/8vdTRAJRZkRD2Jua9", "sameAs": ["https://www.instagram.com/souvenirkenangan.id", "https://www.threads.com/@souvenirkenangan.id", "https://www.tiktok.com/@souvenir.kenangan"]}</script>
+<link rel="preload" as="image" href="video/hero-poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,500;1,300&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme:light;
-  --bg:#ffffff; --surface:#faf6ee; --ink:#2a2116; --muted:#6e6250; --line:#eadfcc;
-  --gold:#e3b172; --gold-deep:#d8a066; --gold-text:#8a5d1a; --on-gold:#2a1a05;
+  --bg:#f8eedb; --surface:rgba(255,250,239,.72); --ink:#2a2116; --muted:#5a4b36; --line:rgba(122,79,18,.2);
+  --gold:#e3b172; --gold-deep:#d8a066; --gold-text:#7a4f12; --on-gold:#2a1a05;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
@@ -122,6 +123,34 @@ dialog button{display:block;width:100%;padding:12px;background:none;color:var(--
 @media (min-width:640px){.gallery{grid-template-columns:repeat(4,1fr);gap:10px}}
 @media (max-width:560px){.menu a.t{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== Tema gradasi champagne-gold + nav gelap ===== */
+:root{--bg:#f8eedb;--surface:rgba(255,250,239,.72);--line:rgba(122,79,18,.2);--muted:#5a4b36;--gold-text:#7a4f12;--dark:#140d07}
+html{background:#e8cf9f}
+body{background:linear-gradient(180deg,#f8eedb 0,#f8eedb 800px,#f0ddb8 38%,#e8cf9f 100%)}
+body::before{background:var(--dark)}
+nav.bar{background:rgba(20,13,7,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(227,177,114,.28)}
+.logo{color:#e3b172}
+.btn{background:linear-gradient(135deg,#f5d79f,#e3b172 55%,#d19a55);border-color:rgba(122,79,18,.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 14px rgba(122,79,18,.2)}
+.btn:hover{background:linear-gradient(135deg,#f8deac,#e8bb7d 55%,#d8a35e);border-color:rgba(122,79,18,.55)}
+.btn.ghost{background:rgba(20,13,7,.3);color:#f6dfb4!important;border-color:rgba(227,177,114,.7);box-shadow:none}
+.btn.ghost:hover{background:rgba(20,13,7,.5)}
+a:focus-visible,button:focus-visible{outline:2px solid #c98a2e;outline-offset:3px}
+dialog{background:#fbf3e2}
+.klien-grid{background:#fffdf8}
+
+/* ===== Hero dengan video loop ===== */
+main.wrap{padding-top:14px}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:min(86vh,720px);min-height:min(86svh,720px);display:grid;align-items:center;text-align:center;padding:56px 0 120px;background:#140d07 url(video/hero-poster.jpg) center/cover no-repeat;color:#fbf1dd}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 72% 62% at 50% 44%,rgba(14,8,4,.52),rgba(14,8,4,0) 78%),linear-gradient(180deg,rgba(14,8,4,.28) 0,rgba(14,8,4,0) 24%,rgba(14,8,4,0) 84%,#f8eedb 100%)}
+.hero img{width:min(300px,70vw);height:auto;display:block;margin:0 auto 22px;filter:drop-shadow(0 6px 22px rgba(0,0,0,.4))}
+.hero h1{font:300 clamp(32px,6.6vw,58px)/1.08 "Newsreader",Georgia,serif;color:#fbf1dd;max-width:20ch;margin:0 auto;text-shadow:0 2px 26px rgba(0,0,0,.5)}
+.hero p{color:#ecd8b2;font-size:17px;max-width:44ch;margin:18px auto 32px;text-shadow:0 1px 14px rgba(0,0,0,.5)}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero-in>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-in>*:nth-child(2){animation-delay:.12s}.hero-in>*:nth-child(3){animation-delay:.24s}.hero-in>*:nth-child(4){animation-delay:.36s}
+@media (prefers-reduced-motion:reduce){.hero-video{display:none}.hero-in>*{animation:none}}
 </style>
 </head>
 <body>
@@ -135,8 +164,13 @@ dialog button{display:block;width:100%;padding:12px;background:none;color:var(--
   </div>
 </nav>
 
-<main class="wrap">
-  <div class="hero">
+<header class="hero" id="hero">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="video/hero-poster.jpg" aria-hidden="true" tabindex="-1">
+    <source src="video/hero.mp4" type="video/mp4">
+    <source src="video/hero.webm" type="video/webm">
+  </video>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
     <img id="logoImg" alt="Logo Souvenir Kenangan" src="logo/logo-sk.webp" width="640" height="432" fetchpriority="high">
     <h1>Souvenir custom,<br>dibuat sesuai ceritamu</h1>
     <p>Mug, tumbler, totebag, payung, dan banyak lagi dengan desain pilihanmu. Harga mulai Rp 1.000-an.</p>
@@ -145,7 +179,9 @@ dialog button{display:block;width:100%;padding:12px;background:none;color:var(--
       <a class="btn ghost" href="#portofolio">Lihat portofolio</a>
     </div>
   </div>
+</header>
 
+<main class="wrap">
   <div class="social">
     <a href="https://www.instagram.com/souvenirkenangan.id" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span><span>Instagram</span></a>
     <a href="https://www.threads.com/@souvenirkenangan.id" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17.5 8.5C16.6 5.6 14.6 4 12 4 8.4 4 6 6.9 6 12s2.4 8 6 8c2.9 0 4.8-1.6 4.8-3.8 0-2.2-1.9-3.4-4.6-3.4-2.3 0-3.7 1-3.7 2.4 0 1.2 1 2 2.6 2 2.3 0 3.6-1.8 3.6-4.7 0-2.3-1.3-3.6-3.4-3.6-1.2 0-2.2.5-2.8 1.5"/></svg></span><span>Threads</span></a>
@@ -315,6 +351,16 @@ Array.prototype.forEach.call(document.querySelectorAll("#pay button"), function(
     catch (err) { bt.textContent = "Tekan lama angkanya"; }
   });
 });
+
+(function(){
+  var v = document.querySelector(".hero-video"); if (!v) return;
+  var c = navigator.connection || {};
+  if (c.saveData || matchMedia("(prefers-reduced-motion: reduce)").matches) { v.remove(); return; }
+  function play(){ var p = v.play && v.play(); if (p && p.catch) p.catch(function(){}); }
+  play();
+  if ("IntersectionObserver" in window) new IntersectionObserver(function(es){ es[0].isIntersecting ? play() : v.pause(); }).observe(v);
+  document.addEventListener("visibilitychange", function(){ if (document.hidden) v.pause(); else play(); });
+})();
 </script>
 </body>
 </html>
