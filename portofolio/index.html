@@ -10,7 +10,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#140d07">
+<meta name="theme-color" content="#fff6e8">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Souvenir Kenangan">
@@ -95,6 +95,29 @@ nav.bar{background:rgba(20,13,7,.95);-webkit-backdrop-filter:blur(10px);backdrop
 a:focus-visible,button:focus-visible{outline:2px solid #c98a2e;outline-offset:3px}
 dialog{background:#fbf3e2}
 .klien-grid{background:#fffdf8}
+
+/* ===== TEMA LEMBUT v2: krem - blush - champagne, tanpa warna hitam ===== */
+:root{--bg:#fff6e8;--surface:rgba(255,251,243,.78);--line:rgba(150,100,40,.22);--muted:#6a5538;--gold-text:#8a5a18;--dark:#fff6e8}
+html{background:#f3d9c2}
+body{background:
+ radial-gradient(60% 34% at 92% 18%,rgba(244,191,176,.42),rgba(244,191,176,0) 70%),
+ radial-gradient(55% 30% at 4% 46%,rgba(241,207,142,.38),rgba(241,207,142,0) 70%),
+ radial-gradient(60% 30% at 90% 78%,rgba(244,191,176,.34),rgba(244,191,176,0) 70%),
+ linear-gradient(180deg,#fff6e8 0,#fff6e8 700px,#fcead6 30%,#f8e0cb 64%,#f3d5bd 100%)}
+body::before{background:rgba(255,246,232,.92)}
+nav.bar{background:rgba(255,247,235,.84);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid rgba(190,140,70,.28);box-shadow:0 6px 24px rgba(150,100,40,.08)}
+.logo{color:#8a5a18}
+.btn.ghost{background:rgba(255,250,240,.6);color:#7a4f12!important;border-color:rgba(160,110,45,.55);box-shadow:none}
+.btn.ghost:hover{background:rgba(255,250,240,.9)}
+dialog{background:#fff7ea}
+.hero{background:#f8e1cd url(video/hero-poster.jpg) center/cover no-repeat;color:#4d3513}
+.hero-shade{background:radial-gradient(ellipse 70% 64% at 50% 46%,rgba(255,246,232,.62),rgba(255,246,232,0) 78%),linear-gradient(180deg,rgba(255,246,232,.55) 0,rgba(255,246,232,0) 22%,rgba(255,246,232,0) 80%,#fff6e8 100%)}
+.hero img{filter:brightness(.78) saturate(1.35) contrast(1.12) drop-shadow(0 3px 10px rgba(110,70,15,.3))}
+.hero h1{color:#4d3513;text-shadow:0 1px 22px rgba(255,246,232,.95),0 0 3px rgba(255,246,232,.7)}
+.hero p{color:#5e4726;text-shadow:0 1px 16px rgba(255,246,232,.95)}
+.hero[data-latar="foto"] .hero-video{display:none}
+footer{margin-top:24px;border-top:1px solid rgba(150,100,40,.2);justify-content:center;text-align:center}
+h1{color:#4d3513}
 </style>
 </head>
 <body>
