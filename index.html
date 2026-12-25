@@ -10,7 +10,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#fff6e8">
+<meta name="theme-color" content="#faf4ea">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Souvenir Kenangan">
@@ -19,7 +19,7 @@
 <meta property="og:url" content="https://souvenirkenangan.site/">
 <meta property="og:image" content="https://souvenirkenangan.site/og-image.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Souvenir Kenangan", "url": "https://souvenirkenangan.site/", "image": "https://souvenirkenangan.site/og-image.png", "logo": "https://souvenirkenangan.site/apple-touch-icon.png", "description": "Souvenir custom di Sleman, Yogyakarta: mug, tumbler, totebag, handbag, pouch, dompet, cardholder, payung, piring, mangkok, dan lainnya. Pesan lewat WhatsApp.", "telephone": "+6288239885773", "address": {"@type": "PostalAddress", "streetAddress": "Jl. Abu Bakar No.47A, RT.2/RW.38, Sembego, Maguwoharjo", "addressLocality": "Kecamatan Depok, Kabupaten Sleman", "addressRegion": "Daerah Istimewa Yogyakarta", "postalCode": "55282", "addressCountry": "ID"}, "hasMap": "https://maps.app.goo.gl/8vdTRAJRZkRD2Jua9", "sameAs": ["https://www.instagram.com/souvenirkenangan.id", "https://www.threads.com/@souvenirkenangan.id", "https://www.tiktok.com/@souvenir.kenangan"]}</script>
-<link rel="preload" as="image" href="video/hero-poster.jpg">
+<link rel="preload" as="image" href="foto/hero-bg-sm.jpg" media="(max-width:699px)"><link rel="preload" as="image" href="foto/hero-bg.jpg" media="(min-width:700px)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,500;1,300&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
@@ -141,7 +141,7 @@ dialog{background:#fbf3e2}
 
 /* ===== Hero dengan video loop ===== */
 main.wrap{padding-top:14px}
-.hero{position:relative;isolation:isolate;overflow:hidden;min-height:min(86vh,720px);min-height:min(86svh,720px);display:grid;align-items:center;text-align:center;padding:56px 0 120px;background:#140d07 url(video/hero-poster.jpg) center/cover no-repeat;color:#fbf1dd}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:min(86vh,720px);min-height:min(86svh,720px);display:grid;align-items:center;text-align:center;padding:56px 0 120px;background:#140d07 center/cover no-repeat;color:#fbf1dd}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .hero-shade{position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 72% 62% at 50% 44%,rgba(14,8,4,.52),rgba(14,8,4,0) 78%),linear-gradient(180deg,rgba(14,8,4,.28) 0,rgba(14,8,4,0) 24%,rgba(14,8,4,0) 84%,#f8eedb 100%)}
 .hero img{width:min(300px,70vw);height:auto;display:block;margin:0 auto 22px;filter:drop-shadow(0 6px 22px rgba(0,0,0,.4))}
@@ -166,13 +166,64 @@ nav.bar{background:rgba(255,247,235,.84);-webkit-backdrop-filter:blur(14px) satu
 .btn.ghost{background:rgba(255,250,240,.6);color:#7a4f12!important;border-color:rgba(160,110,45,.55);box-shadow:none}
 .btn.ghost:hover{background:rgba(255,250,240,.9)}
 dialog{background:#fff7ea}
-.hero{background:#f8e1cd url(video/hero-poster.jpg) center/cover no-repeat;color:#4d3513}
+.hero{background:#f8e1cd center/cover no-repeat;color:#4d3513}
 .hero-shade{background:radial-gradient(ellipse 70% 64% at 50% 46%,rgba(255,246,232,.62),rgba(255,246,232,0) 78%),linear-gradient(180deg,rgba(255,246,232,.55) 0,rgba(255,246,232,0) 22%,rgba(255,246,232,0) 80%,#fff6e8 100%)}
 .hero img{filter:brightness(.78) saturate(1.35) contrast(1.12) drop-shadow(0 3px 10px rgba(110,70,15,.3))}
 .hero h1{color:#4d3513;text-shadow:0 1px 22px rgba(255,246,232,.95),0 0 3px rgba(255,246,232,.7)}
 .hero p{color:#5e4726;text-shadow:0 1px 16px rgba(255,246,232,.95)}
 .hero[data-latar="foto"] .hero-video{display:none}
 footer{margin-top:24px;border-top:1px solid rgba(150,100,40,.2);justify-content:center;text-align:center}
+
+/* ===== TEMA v3: palet krem - latte - cokelat, selaras foto hero ===== */
+:root{--bg:#faf4ea;--surface:rgba(255,251,245,.82);--line:rgba(120,80,40,.2);--muted:#62503e;--gold-text:#7b4d24;--dark:#faf4ea;--cocoa:#46301f}
+html{background:#e6d2b8}
+body{background:
+ radial-gradient(60% 30% at 95% 14%,rgba(214,176,138,.30),rgba(214,176,138,0) 70%),
+ radial-gradient(55% 28% at 2% 48%,rgba(225,196,150,.30),rgba(225,196,150,0) 70%),
+ radial-gradient(60% 26% at 92% 80%,rgba(205,165,125,.26),rgba(205,165,125,0) 70%),
+ linear-gradient(180deg,#faf4ea 0,#faf4ea 700px,#f3e7d6 28%,#ecdcc4 62%,#e3cdb0 100%)}
+body::before{background:rgba(250,244,234,.92)}
+nav.bar{background:rgba(250,244,234,.86);border-bottom:1px solid rgba(120,80,40,.22);box-shadow:0 6px 24px rgba(90,55,20,.08)}
+.logo{color:#7b4d24}
+.btn{background:linear-gradient(135deg,#efcf9a,#d9a965 55%,#c08a45);border-color:rgba(100,62,24,.4);color:#2e1b0c!important}
+.btn.ghost{background:rgba(255,251,245,.65);color:#6b4220!important;border-color:rgba(120,80,40,.5)}
+.btn.ghost:hover{background:rgba(255,251,245,.95)}
+h2{color:#7b4d24}
+a:focus-visible,button:focus-visible{outline-color:#b07a35}
+dialog{background:#fbf5ea}
+h1{color:#3d2a17}
+.fab{box-shadow:0 6px 18px rgba(70,40,15,.28)}
+
+/* ===== Hero dengan FOTO + lapisan gelap transparan ===== */
+.hero{background:#4a3828 url(foto/hero-bg-sm.jpg) 62% center/cover no-repeat;color:#fff;min-height:min(88svh,740px);padding:64px 0 130px}
+@media (min-width:700px){.hero{background-image:url(foto/hero-bg.jpg)}}
+@media (max-width:699px){.hero{background-position:70% center}}
+.hero-shade{background:
+ radial-gradient(ellipse 75% 65% at 50% 46%,rgba(24,14,7,.16),rgba(24,14,7,0) 80%),
+ linear-gradient(rgba(28,17,9,.40),rgba(28,17,9,.40)),
+ linear-gradient(180deg,rgba(250,244,234,0) 82%,#faf4ea 100%)}
+.hero img{filter:drop-shadow(0 4px 14px rgba(0,0,0,.45)) brightness(1.08);width:min(260px,64vw)}
+.hero h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.hero p{color:#f6ead7;text-shadow:0 1px 14px rgba(0,0,0,.55)}
+.hero .btn.ghost{background:rgba(255,255,255,.1);color:#fff!important;border-color:rgba(255,255,255,.75);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.22)}
+
+/* ===== Footer lebar penuh (referensi adaproject.id) ===== */
+footer.site-foot{margin-top:84px;padding:64px 0 28px;background:linear-gradient(180deg,#4a3322 0,#3b281b 100%);color:#efe2cf;display:block;font-size:15px;border-top:3px solid #c9a15f}
+.site-foot .fgrid{display:grid;grid-template-columns:1.25fr repeat(3,1fr);gap:40px 32px}
+.site-foot .fbrand img{width:150px;height:auto;display:block;margin:0 0 16px;filter:brightness(1.12)}
+.site-foot .fbrand p{margin:0;color:#e3d2ba;max-width:26ch;line-height:1.55}
+.site-foot h3{font:600 13px/1.2 "Figtree",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e6bd7e;margin:0 0 18px}
+.site-foot .fcol a{display:block;color:#efe2cf;text-decoration:none;padding:6px 0;line-height:1.4}
+.site-foot .fcol a:hover{color:#f3cd8e;text-decoration:underline;text-underline-offset:4px}
+.site-foot .fbottom{margin-top:44px;padding-top:22px;border-top:1px solid rgba(239,226,207,.22);font-size:13.5px;color:#d9c7ac}
+.site-foot .fbottom p{margin:0 0 6px}
+.site-foot .faddr{color:#c8b496}
+@media (max-width:860px){.site-foot .fgrid{grid-template-columns:1fr 1fr}.site-foot .fbrand{grid-column:1/-1}}
+@media (max-width:420px){.site-foot .fgrid{grid-template-columns:1fr 1fr;gap:32px 16px}}
+footer.site-foot{text-align:left}
+footer.site-foot{padding-bottom:calc(28px + 64px)}
+@media (min-width:861px){footer.site-foot{padding-bottom:36px}}
 </style>
 </head>
 <body>
@@ -187,19 +238,14 @@ footer{margin-top:24px;border-top:1px solid rgba(150,100,40,.2);justify-content:
 </nav>
 
 <!-- ============================================================
-  GANTI LATAR JUDUL (HERO) DENGAN FOTO / VIDEO SENDIRI
-  Cara 1 - VIDEO : timpa file di folder video/ dengan nama yang sama:
-     video/hero.mp4  (wajib, utama)   video/hero.webm (opsional)
-     video/hero-poster.jpg (gambar cadangan saat video belum siap)
-  Cara 2 - FOTO SAJA : timpa video/hero-poster.jpg dengan fotomu,
-     lalu ubah data-latar="video" di bawah menjadi data-latar="foto"
-  Saran: video 8-15 detik, tanpa suara, di bawah 3 MB; foto lebar 1600px.
+  GANTI FOTO LATAR JUDUL (HERO)
+  Timpa file ini dengan fotomu (nama file harus sama):
+     foto/hero-bg.jpg     -> layar laptop / tablet (lebar 1600 px)
+     foto/hero-bg-sm.jpg  -> layar HP (lebar 800 px)
+  Gelap-terangnya lapisan foto: cari "rgba(28,17,9,.40)" di CSS
+  (angka .40 = 40%; naikkan jadi .50 agar lebih gelap, turunkan .30 agar lebih terang).
   ============================================================ -->
-<header class="hero" id="hero" data-latar="video">
-  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="video/hero-poster.jpg" aria-hidden="true" tabindex="-1">
-    <source src="video/hero.mp4" type="video/mp4">
-    <source src="video/hero.webm" type="video/webm">
-  </video>
+<header class="hero" id="hero" data-latar="foto">
   <div class="hero-shade"></div>
   <div class="wrap hero-in">
     <img id="logoImg" alt="Logo Souvenir Kenangan" src="logo/logo-sk.webp" width="640" height="432" fetchpriority="high">
@@ -330,11 +376,44 @@ footer{margin-top:24px;border-top:1px solid rgba(150,100,40,.2);justify-content:
     <p>Ceritakan idenya, kami bantu wujudkan.</p>
     <a class="btn" href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20pesan%20souvenir%20custom." target="_blank" rel="noopener">Chat sekarang</a>
   </div>
-
-  <footer>
-    <span>&copy; 2026 Souvenir Kenangan</span>
-  </footer>
 </main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <img src="logo/logo-sk.webp" alt="Souvenir Kenangan" width="640" height="432" loading="lazy">
+        <p>Souvenir custom untuk momen yang berarti.</p>
+      </div>
+      <nav class="fcol" aria-label="Jelajahi">
+        <h3>Jelajahi</h3>
+        <a href="#produk">Produk</a>
+        <a href="portofolio/">Portofolio</a>
+        <a href="#klien">Dipercaya oleh</a>
+        <a href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20lihat%20katalognya." target="_blank" rel="noopener">Katalog</a>
+      </nav>
+      <nav class="fcol" aria-label="Bantuan">
+        <h3>Bantuan</h3>
+        <a href="#pembayaran">Cara pembayaran</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="https://maps.app.goo.gl/8vdTRAJRZkRD2Jua9" target="_blank" rel="noopener">Buka di Google Maps</a>
+        <a href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20pesan%20souvenir%20custom." target="_blank" rel="noopener">Tanya lewat WhatsApp</a>
+      </nav>
+      <nav class="fcol" aria-label="Hubungi kami">
+        <h3>Hubungi kami</h3>
+        <a href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20pesan%20souvenir%20custom." target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/souvenirkenangan.id" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@souvenir.kenangan" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.threads.com/@souvenirkenangan.id" target="_blank" rel="noopener">Threads</a>
+      </nav>
+    </div>
+    <div class="fbottom">
+      <p>&copy; 2026 Souvenir Kenangan. Harga mulai Rp 1.000-an; konfirmasi harga lewat WhatsApp sebelum pembayaran.</p>
+      <p class="faddr">Jl. Abu Bakar No.47A, Sembego, Maguwoharjo, Kec. Depok, Kabupaten Sleman, DIY 55282 &middot; WhatsApp 0882-3988-5773</p>
+    </div>
+  </div>
+</footer>
+
 
 <a class="btn fab" href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20pesan%20souvenir%20custom." target="_blank" rel="noopener" aria-label="Chat WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
 <dialog id="dlg"><img id="big" alt=""><button type="button" id="tutup">Tutup</button></dialog>
