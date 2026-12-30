@@ -2,329 +2,132 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light">
-<title>Portofolio | Souvenir Kenangan</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Souvenir Custom | Souvenir Kenangan</title>
 <meta name="description" content="Portofolio Souvenir Kenangan: souvenir custom untuk instansi, perusahaan, pernikahan, dan acara keluarga di Sleman, Yogyakarta.">
 <link rel="canonical" href="https://souvenirkenangan.site/portofolio/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#faf4ea">
+<meta name="theme-color" content="#F8F6F1">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Souvenir Kenangan">
-<meta property="og:title" content="Portofolio | Souvenir Kenangan">
+<meta property="og:title" content="Portfolio Souvenir Custom | Souvenir Kenangan">
 <meta property="og:description" content="Portofolio Souvenir Kenangan: souvenir custom untuk instansi, perusahaan, pernikahan, dan acara keluarga di Sleman, Yogyakarta.">
 <meta property="og:url" content="https://souvenirkenangan.site/portofolio/">
-<meta property="og:image" content="https://souvenirkenangan.site/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,500;1,300&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{
-  color-scheme:light;
-  --bg:#f8eedb; --surface:rgba(255,250,239,.72); --ink:#2a2116; --muted:#5a4b36; --line:rgba(122,79,18,.2);
-  --gold:#e3b172; --gold-deep:#d8a066; --gold-text:#7a4f12; --on-gold:#2a1a05;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-*{box-sizing:border-box}
-html{background:var(--bg);scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Figtree",system-ui,sans-serif}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
-.wrap{max-width:960px;margin:0 auto;padding:0 22px}
-nav.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 12px;min-height:64px;padding-top:8px;padding-bottom:8px;max-width:960px;margin:0 auto;padding-left:22px;padding-right:22px}
-.logo{font:500 22px "Newsreader",Georgia,serif;text-decoration:none;color:var(--gold-text)}
-.menu{display:flex;gap:8px;align-items:center}
-.btn{display:inline-block;background:var(--gold);color:var(--on-gold)!important;text-decoration:none;font-weight:500;font-size:15px;padding:12px 24px;border-radius:6px;border:1px solid var(--gold);cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--gold-deep);border-color:var(--gold-deep)}
-.btn.sm{padding:9px 16px;font-size:14px}
-.btn.ghost{background:transparent;color:var(--gold-text)!important}
-.btn.ghost:hover{background:var(--surface)}
-a:focus-visible,button:focus-visible{outline:2px solid var(--gold-text);outline-offset:3px}
-@media (max-width:420px){.logo{font-size:18px}.btn.sm{padding:8px 12px;font-size:13px}}
-h1{font:300 clamp(30px,7vw,42px)/1.1 "Newsreader",Georgia,serif;margin:0}
-h2{font:300 clamp(26px,5vw,34px)/1.1 "Newsreader",Georgia,serif;margin:0 0 8px;color:var(--gold-text)}
-.head{text-align:center;padding:44px 0 26px}
-.head img{width:min(200px,50vw);height:auto;display:block;margin:0 auto 20px}
-.head p{color:var(--muted);margin:10px auto 0;max-width:42ch}
-.cta{margin:36px 0 8px;text-align:center}
-.cta p{color:var(--muted);margin:0 0 12px}
-.back{text-align:center;padding:20px 0 44px;font-size:14px}
-.back a{color:var(--gold-text)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 22px}
-.chip{font:500 14px "Figtree",sans-serif;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
-.grid{columns:2;column-gap:10px}
-.tile{display:block;width:100%;margin:0 0 10px;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface);cursor:zoom-in;break-inside:avoid;text-align:left;font:inherit;color:inherit}
-.tile[hidden]{display:none}
-.tile img{display:block;width:100%;height:auto}
-.tile .cap{display:block;padding:8px 10px 10px;font-size:13px;line-height:1.35;color:var(--muted)}
-@media (min-width:760px){.grid{columns:3}}
-section.blok{padding:56px 0 0}
-.quotes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.q{margin:0;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-.q blockquote{margin:0 0 12px;font:italic 300 19px/1.45 "Newsreader",Georgia,serif}
-.q figcaption b{display:block;font-weight:500}
-.q figcaption span{color:var(--muted);font-size:14px}
-.q img{display:block;width:100%;height:auto;border-radius:8px;margin-bottom:12px;border:1px solid var(--line)}
-dialog{border:1px solid var(--gold);padding:0;background:var(--surface);max-width:94vw;max-height:92vh;border-radius:10px;overflow:hidden}
-dialog::backdrop{background:rgba(0,0,0,.72)}
-dialog img{display:block;max-width:94vw;max-height:76vh;width:auto;height:auto;margin:0 auto}
-.dcap{padding:10px 14px;text-align:center;font-size:14px;color:var(--muted)}
-.dbar{display:flex;border-top:1px solid var(--line)}
-.dbar button{flex:1;padding:12px;background:none;border:0;color:var(--ink);font:inherit;cursor:pointer}
-.dbar button+button{border-left:1px solid var(--line)}
-
-
-/* ===== Tema gradasi champagne-gold + nav gelap ===== */
-:root{--bg:#f8eedb;--surface:rgba(255,250,239,.72);--line:rgba(122,79,18,.2);--muted:#5a4b36;--gold-text:#7a4f12;--dark:#140d07}
-html{background:#e8cf9f}
-body{background:linear-gradient(180deg,#f8eedb 0,#f8eedb 800px,#f0ddb8 38%,#e8cf9f 100%)}
-body::before{background:var(--dark)}
-nav.bar{background:rgba(20,13,7,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(227,177,114,.28)}
-.logo{color:#e3b172}
-.btn{background:linear-gradient(135deg,#f5d79f,#e3b172 55%,#d19a55);border-color:rgba(122,79,18,.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 14px rgba(122,79,18,.2)}
-.btn:hover{background:linear-gradient(135deg,#f8deac,#e8bb7d 55%,#d8a35e);border-color:rgba(122,79,18,.55)}
-.btn.ghost{background:rgba(20,13,7,.3);color:#f6dfb4!important;border-color:rgba(227,177,114,.7);box-shadow:none}
-.btn.ghost:hover{background:rgba(20,13,7,.5)}
-a:focus-visible,button:focus-visible{outline:2px solid #c98a2e;outline-offset:3px}
-dialog{background:#fbf3e2}
-.klien-grid{background:#fffdf8}
-
-/* ===== TEMA LEMBUT v2: krem - blush - champagne, tanpa warna hitam ===== */
-:root{--bg:#fff6e8;--surface:rgba(255,251,243,.78);--line:rgba(150,100,40,.22);--muted:#6a5538;--gold-text:#8a5a18;--dark:#fff6e8}
-html{background:#f3d9c2}
-body{background:
- radial-gradient(60% 34% at 92% 18%,rgba(244,191,176,.42),rgba(244,191,176,0) 70%),
- radial-gradient(55% 30% at 4% 46%,rgba(241,207,142,.38),rgba(241,207,142,0) 70%),
- radial-gradient(60% 30% at 90% 78%,rgba(244,191,176,.34),rgba(244,191,176,0) 70%),
- linear-gradient(180deg,#fff6e8 0,#fff6e8 700px,#fcead6 30%,#f8e0cb 64%,#f3d5bd 100%)}
-body::before{background:rgba(255,246,232,.92)}
-nav.bar{background:rgba(255,247,235,.84);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid rgba(190,140,70,.28);box-shadow:0 6px 24px rgba(150,100,40,.08)}
-.logo{color:#8a5a18}
-.btn.ghost{background:rgba(255,250,240,.6);color:#7a4f12!important;border-color:rgba(160,110,45,.55);box-shadow:none}
-.btn.ghost:hover{background:rgba(255,250,240,.9)}
-dialog{background:#fff7ea}
-.hero{background:#f8e1cd url(video/hero-poster.jpg) center/cover no-repeat;color:#4d3513}
-.hero-shade{background:radial-gradient(ellipse 70% 64% at 50% 46%,rgba(255,246,232,.62),rgba(255,246,232,0) 78%),linear-gradient(180deg,rgba(255,246,232,.55) 0,rgba(255,246,232,0) 22%,rgba(255,246,232,0) 80%,#fff6e8 100%)}
-.hero img{filter:brightness(.78) saturate(1.35) contrast(1.12) drop-shadow(0 3px 10px rgba(110,70,15,.3))}
-.hero h1{color:#4d3513;text-shadow:0 1px 22px rgba(255,246,232,.95),0 0 3px rgba(255,246,232,.7)}
-.hero p{color:#5e4726;text-shadow:0 1px 16px rgba(255,246,232,.95)}
-.hero[data-latar="foto"] .hero-video{display:none}
-footer{margin-top:24px;border-top:1px solid rgba(150,100,40,.2);justify-content:center;text-align:center}
-h1{color:#4d3513}
-
-/* ===== TEMA v3: palet krem - latte - cokelat, selaras foto hero ===== */
-:root{--bg:#faf4ea;--surface:rgba(255,251,245,.82);--line:rgba(120,80,40,.2);--muted:#62503e;--gold-text:#7b4d24;--dark:#faf4ea;--cocoa:#46301f}
-html{background:#e6d2b8}
-body{background:
- radial-gradient(60% 30% at 95% 14%,rgba(214,176,138,.30),rgba(214,176,138,0) 70%),
- radial-gradient(55% 28% at 2% 48%,rgba(225,196,150,.30),rgba(225,196,150,0) 70%),
- radial-gradient(60% 26% at 92% 80%,rgba(205,165,125,.26),rgba(205,165,125,0) 70%),
- linear-gradient(180deg,#faf4ea 0,#faf4ea 700px,#f3e7d6 28%,#ecdcc4 62%,#e3cdb0 100%)}
-body::before{background:rgba(250,244,234,.92)}
-nav.bar{background:rgba(250,244,234,.86);border-bottom:1px solid rgba(120,80,40,.22);box-shadow:0 6px 24px rgba(90,55,20,.08)}
-.logo{color:#7b4d24}
-.btn{background:linear-gradient(135deg,#efcf9a,#d9a965 55%,#c08a45);border-color:rgba(100,62,24,.4);color:#2e1b0c!important}
-.btn.ghost{background:rgba(255,251,245,.65);color:#6b4220!important;border-color:rgba(120,80,40,.5)}
-.btn.ghost:hover{background:rgba(255,251,245,.95)}
-h2{color:#7b4d24}
-a:focus-visible,button:focus-visible{outline-color:#b07a35}
-dialog{background:#fbf5ea}
-h1{color:#3d2a17}
-.fab{box-shadow:0 6px 18px rgba(70,40,15,.28)}
-
-/* ===== Footer lebar penuh (referensi adaproject.id) ===== */
-footer.site-foot{margin-top:84px;padding:64px 0 28px;background:linear-gradient(180deg,#4a3322 0,#3b281b 100%);color:#efe2cf;display:block;font-size:15px;border-top:3px solid #c9a15f}
-.site-foot .fgrid{display:grid;grid-template-columns:1.25fr repeat(3,1fr);gap:40px 32px}
-.site-foot .fbrand img{width:150px;height:auto;display:block;margin:0 0 16px;filter:brightness(1.12)}
-.site-foot .fbrand p{margin:0;color:#e3d2ba;max-width:26ch;line-height:1.55}
-.site-foot h3{font:600 13px/1.2 "Figtree",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e6bd7e;margin:0 0 18px}
-.site-foot .fcol a{display:block;color:#efe2cf;text-decoration:none;padding:6px 0;line-height:1.4}
-.site-foot .fcol a:hover{color:#f3cd8e;text-decoration:underline;text-underline-offset:4px}
-.site-foot .fbottom{margin-top:44px;padding-top:22px;border-top:1px solid rgba(239,226,207,.22);font-size:13.5px;color:#d9c7ac}
-.site-foot .fbottom p{margin:0 0 6px}
-.site-foot .faddr{color:#c8b496}
-@media (max-width:860px){.site-foot .fgrid{grid-template-columns:1fr 1fr}.site-foot .fbrand{grid-column:1/-1}}
-@media (max-width:420px){.site-foot .fgrid{grid-template-columns:1fr 1fr;gap:32px 16px}}
-footer.site-foot{text-align:left}
-footer.site-foot{padding-bottom:calc(28px + 64px)}
-@media (min-width:861px){footer.site-foot{padding-bottom:36px}}
-
-/* ===== v4: latar bergradasi ===== */
-body{background:
- repeating-linear-gradient(0deg,rgba(120,80,40,.025) 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,rgba(120,80,40,.02) 0 1px,transparent 1px 4px),
- radial-gradient(70% 480px at 92% 300px,rgba(222,184,140,.40),rgba(222,184,140,0) 70%),
- radial-gradient(60% 520px at 4% 1100px,rgba(236,205,160,.45),rgba(236,205,160,0) 70%),
- linear-gradient(180deg,#f6ecdc 0,#f1e3cf 40%,#e9d8c0 75%,#e0c8a8 100%)}
-
-/* ===== v5: header transparan cokelat tua + logo, footer jam operasional ===== */
-nav.bar{background:linear-gradient(180deg,rgba(58,37,22,.72),rgba(58,37,22,.52));-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);border-bottom:1px solid rgba(233,196,140,.45);box-shadow:0 8px 28px rgba(40,22,10,.22)}
-body::before{background:rgba(58,37,22,.72)}
-nav .logo{display:inline-flex;align-items:center;gap:10px;color:#f7e6c8;text-shadow:0 1px 8px rgba(0,0,0,.35)}
-nav .logo img{height:40px;width:auto;display:block;filter:brightness(1.12) drop-shadow(0 1px 4px rgba(0,0,0,.35))}
-nav .btn.ghost{background:rgba(255,255,255,.1);color:#fff!important;border-color:rgba(255,255,255,.65)}
-nav .btn.ghost:hover{background:rgba(255,255,255,.22)}
-@media (max-width:420px){nav .logo img{height:32px}nav .logo{gap:7px}}
-.site-foot .fgrid{grid-template-columns:1.1fr 1fr 1fr 1fr 1.35fr}
-.site-foot .jam{margin:0;padding:0;list-style:none;color:#efe2cf;line-height:1.45}
-.site-foot .jam li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dashed rgba(239,226,207,.16)}
-.site-foot .jam b{font-weight:500;color:#f6e7cc}
-.site-foot .jam span{color:#e3d2ba;text-align:right}
-.site-foot .jam-note{margin:12px 0 0;font-size:13px;line-height:1.5;color:#d9c7ac}
-@media (max-width:1080px){.site-foot .fgrid{grid-template-columns:1fr 1fr 1fr}.site-foot .fbrand{grid-column:1/-1}.site-foot .fjam{grid-column:1/-1;max-width:420px}}
-@media (max-width:860px){.site-foot .fgrid{grid-template-columns:1fr 1fr}.site-foot .fjam{max-width:none}}
-.site-foot .fgrid{grid-template-columns:.95fr .85fr .95fr .8fr 1.75fr}
-.site-foot .jam b{white-space:nowrap}
-@media (max-width:1080px){.site-foot .fgrid{grid-template-columns:1fr 1fr 1fr}}
-@media (max-width:860px){.site-foot .fgrid{grid-template-columns:1fr 1fr}}
-@media (max-width:480px){nav .in{flex-wrap:nowrap;gap:8px;min-height:58px}nav .logo{font-size:15.5px;gap:6px;min-width:0;white-space:nowrap}nav .logo img{height:30px}nav .menu{gap:6px;flex-shrink:0}nav .btn.sm{padding:7px 10px;font-size:12.5px}.wrap.in{padding-left:16px;padding-right:16px}}
-@media (max-width:350px){nav .logo span{display:none}}
-</style>
+<meta property="og:image" content="https://souvenirkenangan.site/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="font" type="font/woff2" href="../assets/plus-jakarta-sans.woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<nav class="bar" aria-label="Menu utama">
-  <div class="in">
-    <a class="logo" href="../"><img src="../logo/logo-mark.webp" alt="" width="120" height="111"><span>Souvenir Kenangan</span></a>
-    <div class="menu"><a class="btn sm ghost" href="../">Home</a><a class="btn sm" href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20lihat%20katalognya." target="_blank" rel="noopener">Katalog</a></div>
+<a class="lompat" href="#isi">Langsung ke isi</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="merek" href="../"><img src="../logo/logo-mark.webp" alt="" width="120" height="111"><span>Souvenir Kenangan</span></a>
+    <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"></button>
+    <nav class="menu" id="menu" aria-label="Menu utama">
+      <a href="../">Home</a>
+      <a href="../#tentang">Tentang Kami</a>
+      <a href="../katalog/">Katalog Produk</a>
+      <a href="../#layanan">Layanan</a>
+      <a href="../portofolio/" aria-current="page">Portfolio</a>
+      <a href="../#faq">FAQ</a>
+      <a href="../#kontak">Kontak</a>
+      <a class="btn kecil" href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20konsultasi%20soal%20souvenir%20custom." target="_blank" rel="noopener">Konsultasi Sekarang</a>
+    </nav>
   </div>
-</nav>
+</header>
 
-<main class="wrap">
-  <div class="head">
-    <img alt="Logo Souvenir Kenangan" src="../logo/logo-sk.webp" width="640" height="432">
-    <h1>Portofolio</h1>
-    <p>Hasil karya yang pernah kami kerjakan untuk instansi, perusahaan, pernikahan, dan acara keluarga.</p>
+<main id="isi">
+<div class="wrap">
+  <div class="kepala-hal">
+    <h1>Portfolio</h1>
+    <p>Hasil karya untuk instansi, perusahaan, pernikahan, dan acara keluarga.</p>
   </div>
-
-  <div class="chips" id="chips" role="group" aria-label="Filter kategori">
-    <button type="button" class="chip" data-kat="semua" aria-pressed="true">Semua (20)</button>
-    <button type="button" class="chip" data-kat="instansi" aria-pressed="false">Instansi &amp; Perusahaan (8)</button>
-    <button type="button" class="chip" data-kat="pernikahan" aria-pressed="false">Pernikahan (5)</button>
-    <button type="button" class="chip" data-kat="acara" aria-pressed="false">Acara &amp; Peringatan (5)</button>
-    <button type="button" class="chip" data-kat="lainnya" aria-pressed="false">Lainnya (2)</button>
-  </div>
-  <div class="grid" id="grid">
-    <button type="button" class="tile" data-kat="instansi" data-judul="Mug custom UIN Sunan Kalijaga" data-full="../foto/uin.jpg" aria-label="Perbesar: Mug custom UIN Sunan Kalijaga"><img src="../foto/uin.jpg" alt="Mug custom UIN Sunan Kalijaga" width="720" height="960" loading="lazy"><span class="cap">Mug custom UIN Sunan Kalijaga</span></button>
-    <button type="button" class="tile" data-kat="instansi" data-judul="Mug custom Rumah Sakit Permata Hati" data-full="../foto/rs.jpg" aria-label="Perbesar: Mug custom Rumah Sakit Permata Hati"><img src="../foto/rs.jpg" alt="Mug custom Rumah Sakit Permata Hati" width="720" height="540" loading="lazy"><span class="cap">Mug custom Rumah Sakit Permata Hati</span></button>
-    <button type="button" class="tile" data-kat="pernikahan" data-judul="Box souvenir pernikahan" data-full="../foto/box.jpg" aria-label="Perbesar: Box souvenir pernikahan"><img src="../foto/box.jpg" alt="Box souvenir pernikahan" width="720" height="960" loading="lazy"><span class="cap">Box souvenir pernikahan</span></button>
-    <button type="button" class="tile" data-kat="instansi" data-judul="Botol minum custom UGM" data-full="../foto/ugm.jpg" aria-label="Perbesar: Botol minum custom UGM"><img src="../foto/ugm.jpg" alt="Botol minum custom UGM" width="720" height="960" loading="lazy"><span class="cap">Botol minum custom UGM</span></button>
-    <button type="button" class="tile" data-kat="instansi" data-judul="Toples kaca custom Hestia Hotels" data-full="../foto/hestia.jpg" aria-label="Perbesar: Toples kaca custom Hestia Hotels"><img src="../foto/hestia.jpg" alt="Toples kaca custom Hestia Hotels" width="720" height="540" loading="lazy"><span class="cap">Toples kaca custom Hestia Hotels</span></button>
-    <button type="button" class="tile" data-kat="pernikahan" data-judul="Sendok garpu souvenir pernikahan" data-full="../foto/cutlery.jpg" aria-label="Perbesar: Sendok garpu souvenir pernikahan"><img src="../foto/cutlery.jpg" alt="Sendok garpu souvenir pernikahan" width="720" height="960" loading="lazy"><span class="cap">Sendok garpu souvenir pernikahan</span></button>
-    <button type="button" class="tile" data-kat="instansi" data-judul="Tote bag custom Livin&#x27; by Mandiri" data-full="../foto/livin.jpg" aria-label="Perbesar: Tote bag custom Livin&#x27; by Mandiri"><img src="../foto/livin.jpg" alt="Tote bag custom Livin&#x27; by Mandiri" width="720" height="960" loading="lazy"><span class="cap">Tote bag custom Livin&#x27; by Mandiri</span></button>
-    <button type="button" class="tile" data-kat="lainnya" data-judul="Mug custom motif ayam jago" data-full="../foto/rooster.jpg" aria-label="Perbesar: Mug custom motif ayam jago"><img src="../foto/rooster.jpg" alt="Mug custom motif ayam jago" width="720" height="960" loading="lazy"><span class="cap">Mug custom motif ayam jago</span></button>
-    <button type="button" class="tile" data-kat="pernikahan" data-judul="Lilin souvenir pernikahan" data-full="../foto/candle.jpg" aria-label="Perbesar: Lilin souvenir pernikahan"><img src="../foto/candle.jpg" alt="Lilin souvenir pernikahan" width="720" height="960" loading="lazy"><span class="cap">Lilin souvenir pernikahan</span></button>
-    <button type="button" class="tile" data-kat="instansi" data-judul="Kipas custom Urologi FK-KMK UGM" data-full="../foto/urologi.jpg" aria-label="Perbesar: Kipas custom Urologi FK-KMK UGM"><img src="../foto/urologi.jpg" alt="Kipas custom Urologi FK-KMK UGM" width="720" height="788" loading="lazy"><span class="cap">Kipas custom Urologi FK-KMK UGM</span></button>
-    <button type="button" class="tile" data-kat="pernikahan" data-judul="Gantungan kunci souvenir pernikahan" data-full="../foto/key.jpg" aria-label="Perbesar: Gantungan kunci souvenir pernikahan"><img src="../foto/key.jpg" alt="Gantungan kunci souvenir pernikahan" width="720" height="540" loading="lazy"><span class="cap">Gantungan kunci souvenir pernikahan</span></button>
-    <button type="button" class="tile" data-kat="instansi" data-judul="Notebook custom dengan pulpen" data-full="../foto/smap.jpg" aria-label="Perbesar: Notebook custom dengan pulpen"><img src="../foto/smap.jpg" alt="Notebook custom dengan pulpen" width="720" height="960" loading="lazy"><span class="cap">Notebook custom dengan pulpen</span></button>
-    <button type="button" class="tile" data-kat="acara" data-judul="Mangkok custom berukir emas" data-full="../foto/bowl.jpg" aria-label="Perbesar: Mangkok custom berukir emas"><img src="../foto/bowl.jpg" alt="Mangkok custom berukir emas" width="720" height="960" loading="lazy"><span class="cap">Mangkok custom berukir emas</span></button>
-    <button type="button" class="tile" data-kat="instansi" data-judul="Botol custom dengan kemasan mika" data-full="../foto/musimpro.jpg" aria-label="Perbesar: Botol custom dengan kemasan mika"><img src="../foto/musimpro.jpg" alt="Botol custom dengan kemasan mika" width="720" height="960" loading="lazy"><span class="cap">Botol custom dengan kemasan mika</span></button>
-    <button type="button" class="tile" data-kat="pernikahan" data-judul="Cermin dan sachet souvenir pernikahan" data-full="../foto/mirror.jpg" aria-label="Perbesar: Cermin dan sachet souvenir pernikahan"><img src="../foto/mirror.jpg" alt="Cermin dan sachet souvenir pernikahan" width="720" height="540" loading="lazy"><span class="cap">Cermin dan sachet souvenir pernikahan</span></button>
-    <button type="button" class="tile" data-kat="acara" data-judul="Pouch batik custom" data-full="../foto/pouch.jpg" aria-label="Perbesar: Pouch batik custom"><img src="../foto/pouch.jpg" alt="Pouch batik custom" width="720" height="960" loading="lazy"><span class="cap">Pouch batik custom</span></button>
-    <button type="button" class="tile" data-kat="acara" data-judul="Bingkisan anyaman dan mug enamel" data-full="../foto/woven.jpg" aria-label="Perbesar: Bingkisan anyaman dan mug enamel"><img src="../foto/woven.jpg" alt="Bingkisan anyaman dan mug enamel" width="720" height="540" loading="lazy"><span class="cap">Bingkisan anyaman dan mug enamel</span></button>
-    <button type="button" class="tile" data-kat="acara" data-judul="Payung custom peringatan" data-full="../foto/umb.jpg" aria-label="Perbesar: Payung custom peringatan"><img src="../foto/umb.jpg" alt="Payung custom peringatan" width="720" height="540" loading="lazy"><span class="cap">Payung custom peringatan</span></button>
-    <button type="button" class="tile" data-kat="lainnya" data-judul="Kipas batik custom" data-full="../foto/fan.jpg" aria-label="Perbesar: Kipas batik custom"><img src="../foto/fan.jpg" alt="Kipas batik custom" width="720" height="540" loading="lazy"><span class="cap">Kipas batik custom</span></button>
-    <button type="button" class="tile" data-kat="acara" data-judul="Kotak hitam souvenir dengan tag" data-full="../foto/tube.jpg" aria-label="Perbesar: Kotak hitam souvenir dengan tag"><img src="../foto/tube.jpg" alt="Kotak hitam souvenir dengan tag" width="720" height="540" loading="lazy"><span class="cap">Kotak hitam souvenir dengan tag</span></button>
+  <div style="margin-bottom:36px">
+    <div class="saring" role="group" aria-label="Saring portfolio">
+      <button type="button" data-saring="semua" aria-pressed="true">Semua</button>
+      <button type="button" data-saring="wedding" aria-pressed="false">Wedding</button>
+      <button type="button" data-saring="corporate" aria-pressed="false">Corporate</button>
+      <button type="button" data-saring="event" aria-pressed="false">Event</button>
+      <button type="button" data-saring="custom" aria-pressed="false">Custom Gift</button>
+    </div>
   </div>
 
-  <div class="cta">
-    <p>Punya ide souvenir sendiri? Ceritakan ke kami.</p>
-    <a class="btn" href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20sudah%20lihat%20portofolionya%20dan%20mau%20tanya." target="_blank" rel="noopener">Chat WhatsApp</a>
+  <!-- TAMBAH FOTO: salin satu <button class="karya"> ... </button>, lalu ganti foto, nama, dan
+       data-kategori (wedding / corporate / event / custom). Lihat PANDUAN.md. -->
+  <div class="galeri">
+      <button type="button" class="karya" data-kategori="corporate" data-penuh="../foto/uin.jpg"><span class="foto"><img src="../foto/uin.jpg" srcset="../foto/kecil/uin.webp 480w, ../foto/uin.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Mug custom UIN Sunan Kalijaga" width="720" height="960" loading="lazy"></span><span class="nama">Mug custom UIN Sunan Kalijaga</span></button>
+      <button type="button" class="karya" data-kategori="corporate" data-penuh="../foto/rs.jpg"><span class="foto"><img src="../foto/rs.jpg" srcset="../foto/kecil/rs.webp 480w, ../foto/rs.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Mug custom Rumah Sakit Permata Hati" width="720" height="540" loading="lazy"></span><span class="nama">Mug custom Rumah Sakit Permata Hati</span></button>
+      <button type="button" class="karya" data-kategori="wedding" data-penuh="../foto/box.jpg"><span class="foto"><img src="../foto/box.jpg" srcset="../foto/kecil/box.webp 480w, ../foto/box.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Box souvenir pernikahan" width="720" height="960" loading="lazy"></span><span class="nama">Box souvenir pernikahan</span></button>
+      <button type="button" class="karya" data-kategori="corporate" data-penuh="../foto/ugm.jpg"><span class="foto"><img src="../foto/ugm.jpg" srcset="../foto/kecil/ugm.webp 480w, ../foto/ugm.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Botol minum custom UGM" width="720" height="960" loading="lazy"></span><span class="nama">Botol minum custom UGM</span></button>
+      <button type="button" class="karya" data-kategori="corporate" data-penuh="../foto/hestia.jpg"><span class="foto"><img src="../foto/hestia.jpg" srcset="../foto/kecil/hestia.webp 480w, ../foto/hestia.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Toples kaca custom Hestia Hotels" width="720" height="540" loading="lazy"></span><span class="nama">Toples kaca custom Hestia Hotels</span></button>
+      <button type="button" class="karya" data-kategori="wedding" data-penuh="../foto/cutlery.jpg"><span class="foto"><img src="../foto/cutlery.jpg" srcset="../foto/kecil/cutlery.webp 480w, ../foto/cutlery.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Sendok garpu souvenir pernikahan" width="720" height="960" loading="lazy"></span><span class="nama">Sendok garpu souvenir pernikahan</span></button>
+      <button type="button" class="karya" data-kategori="corporate" data-penuh="../foto/livin.jpg"><span class="foto"><img src="../foto/livin.jpg" srcset="../foto/kecil/livin.webp 480w, ../foto/livin.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Tote bag custom Livin&#x27; by Mandiri" width="720" height="960" loading="lazy"></span><span class="nama">Tote bag custom Livin&#x27; by Mandiri</span></button>
+      <button type="button" class="karya" data-kategori="custom" data-penuh="../foto/rooster.jpg"><span class="foto"><img src="../foto/rooster.jpg" srcset="../foto/kecil/rooster.webp 480w, ../foto/rooster.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Mug custom motif ayam jago" width="720" height="960" loading="lazy"></span><span class="nama">Mug custom motif ayam jago</span></button>
+      <button type="button" class="karya" data-kategori="wedding" data-penuh="../foto/candle.jpg"><span class="foto"><img src="../foto/candle.jpg" srcset="../foto/kecil/candle.webp 480w, ../foto/candle.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Lilin souvenir pernikahan" width="720" height="960" loading="lazy"></span><span class="nama">Lilin souvenir pernikahan</span></button>
+      <button type="button" class="karya" data-kategori="corporate" data-penuh="../foto/urologi.jpg"><span class="foto"><img src="../foto/urologi.jpg" srcset="../foto/kecil/urologi.webp 480w, ../foto/urologi.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Kipas custom Urologi FK-KMK UGM" width="720" height="788" loading="lazy"></span><span class="nama">Kipas custom Urologi FK-KMK UGM</span></button>
+      <button type="button" class="karya" data-kategori="wedding" data-penuh="../foto/key.jpg"><span class="foto"><img src="../foto/key.jpg" srcset="../foto/kecil/key.webp 480w, ../foto/key.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Gantungan kunci souvenir pernikahan" width="720" height="540" loading="lazy"></span><span class="nama">Gantungan kunci souvenir pernikahan</span></button>
+      <button type="button" class="karya" data-kategori="corporate" data-penuh="../foto/smap.jpg"><span class="foto"><img src="../foto/smap.jpg" srcset="../foto/kecil/smap.webp 480w, ../foto/smap.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Notebook custom dengan pulpen" width="720" height="960" loading="lazy"></span><span class="nama">Notebook custom dengan pulpen</span></button>
+      <button type="button" class="karya" data-kategori="event" data-penuh="../foto/bowl.jpg"><span class="foto"><img src="../foto/bowl.jpg" srcset="../foto/kecil/bowl.webp 480w, ../foto/bowl.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Mangkok custom berukir emas" width="720" height="960" loading="lazy"></span><span class="nama">Mangkok custom berukir emas</span></button>
+      <button type="button" class="karya" data-kategori="corporate" data-penuh="../foto/musimpro.jpg"><span class="foto"><img src="../foto/musimpro.jpg" srcset="../foto/kecil/musimpro.webp 480w, ../foto/musimpro.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Botol custom dengan kemasan mika" width="720" height="960" loading="lazy"></span><span class="nama">Botol custom dengan kemasan mika</span></button>
+      <button type="button" class="karya" data-kategori="wedding" data-penuh="../foto/mirror.jpg"><span class="foto"><img src="../foto/mirror.jpg" srcset="../foto/kecil/mirror.webp 480w, ../foto/mirror.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Cermin dan sachet souvenir pernikahan" width="720" height="540" loading="lazy"></span><span class="nama">Cermin dan sachet souvenir pernikahan</span></button>
+      <button type="button" class="karya" data-kategori="event" data-penuh="../foto/pouch.jpg"><span class="foto"><img src="../foto/pouch.jpg" srcset="../foto/kecil/pouch.webp 480w, ../foto/pouch.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Pouch batik custom" width="720" height="960" loading="lazy"></span><span class="nama">Pouch batik custom</span></button>
+      <button type="button" class="karya" data-kategori="event" data-penuh="../foto/woven.jpg"><span class="foto"><img src="../foto/woven.jpg" srcset="../foto/kecil/woven.webp 480w, ../foto/woven.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Bingkisan anyaman dan mug enamel" width="720" height="540" loading="lazy"></span><span class="nama">Bingkisan anyaman dan mug enamel</span></button>
+      <button type="button" class="karya" data-kategori="event" data-penuh="../foto/umb.jpg"><span class="foto"><img src="../foto/umb.jpg" srcset="../foto/kecil/umb.webp 480w, ../foto/umb.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Payung custom peringatan" width="720" height="540" loading="lazy"></span><span class="nama">Payung custom peringatan</span></button>
+      <button type="button" class="karya" data-kategori="custom" data-penuh="../foto/fan.jpg"><span class="foto"><img src="../foto/fan.jpg" srcset="../foto/kecil/fan.webp 480w, ../foto/fan.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Kipas batik custom" width="720" height="540" loading="lazy"></span><span class="nama">Kipas batik custom</span></button>
+      <button type="button" class="karya" data-kategori="event" data-penuh="../foto/tube.jpg"><span class="foto"><img src="../foto/tube.jpg" srcset="../foto/kecil/tube.webp 480w, ../foto/tube.jpg 720w" sizes="(max-width:820px) 46vw, 320px" alt="Kotak hitam souvenir dengan tag" width="720" height="540" loading="lazy"></span><span class="nama">Kotak hitam souvenir dengan tag</span></button>
   </div>
-  <div class="back"><a href="../">&larr; Kembali ke website utama</a></div>
+  <div class="ajakan" style="margin-bottom:var(--jarak)">
+    <div><h2>Punya ide souvenir sendiri?</h2><p>Ceritakan idenya, kami bantu wujudkan.</p></div>
+    <a class="btn" href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20sudah%20lihat%20portofolionya%20dan%20mau%20tanya." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Chat WhatsApp</a>
+  </div>
+</div>
 </main>
 
-<footer class="site-foot">
+<footer class="kaki">
   <div class="wrap">
-    <div class="fgrid">
-      <div class="fbrand">
-        <img src="../logo/logo-sk.webp" alt="Souvenir Kenangan" width="640" height="432" loading="lazy">
-        <p>Souvenir custom untuk momen yang berarti.</p>
+    <div class="kaki-grid">
+      <div>
+        <a class="merek" href="../"><img src="../logo/logo-mark.webp" alt="" width="120" height="111" loading="lazy"><span>Souvenir Kenangan</span></a>
       </div>
-      <nav class="fcol" aria-label="Jelajahi">
-        <h3>Jelajahi</h3>
-        <a href="../#produk">Produk</a>
-        <a href="../portofolio/">Portofolio</a>
-        <a href="../#klien">Klien Kami</a>
-        <a href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20lihat%20katalognya." target="_blank" rel="noopener">Katalog</a>
-      </nav>
-      <nav class="fcol" aria-label="Bantuan">
-        <h3>Bantuan</h3>
-        <a href="../#pembayaran">Cara pembayaran</a>
-        <a href="../#lokasi">Lokasi</a>
-        <a href="https://maps.app.goo.gl/8vdTRAJRZkRD2Jua9" target="_blank" rel="noopener">Buka di Google Maps</a>
-        <a href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20pesan%20souvenir%20custom." target="_blank" rel="noopener">Tanya lewat WhatsApp</a>
-      </nav>
-      <nav class="fcol" aria-label="Hubungi kami">
-        <h3>Hubungi kami</h3>
-        <a href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20pesan%20souvenir%20custom." target="_blank" rel="noopener">WhatsApp</a>
-        <a href="https://www.instagram.com/souvenirkenangan.id" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.tiktok.com/@souvenir.kenangan" target="_blank" rel="noopener">TikTok</a>
-        <a href="https://www.threads.com/@souvenirkenangan.id" target="_blank" rel="noopener">Threads</a>
-      </nav>
-      <div class="fcol fjam">
-        <h3>Jam operasional</h3>
-        <ul class="jam">
-          <li><b>Senin - Jum'at</b><span>09.00 - 18.00 WIB</span></li>
-          <li><b>Sabtu</b><span>09.00 - 15.00 WIB</span></li>
-          <li><b>Minggu</b><span>Closed</span></li>
+      <nav aria-label="Navigasi footer">
+        <h3>Navigasi</h3>
+        <ul>
+          <li><a href="../#tentang">Tentang Kami</a></li>
+          <li><a href="../katalog/">Katalog Produk</a></li>
+          <li><a href="../#layanan">Layanan</a></li>
+          <li><a href="../portofolio/">Portfolio</a></li>
+          <li><a href="../#klien">Klien Kami</a></li>
+          <li><a href="../#faq">FAQ</a></li>
+          <li><a href="../#pembayaran">Cara Pembayaran</a></li>
+          <li><a href="../#kontak">Kontak</a></li>
         </ul>
-        <p class="jam-note">Visit dan pengambilan pesanan pada hari Minggu hanya dapat dilakukan dengan membuat janji terlebih dahulu (by appointment).</p>
+      </nav>
+      <div>
+        <h3>Hubungi kami</h3>
+        <ul>
+          <li><a href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20konsultasi%20soal%20souvenir%20custom." target="_blank" rel="noopener">WhatsApp 0882-3988-5773</a></li>
+          <li><a href="https://www.instagram.com/souvenirkenangan.id" target="_blank" rel="noopener">Instagram @souvenirkenangan.id</a></li>
+          <li><a href="https://www.tiktok.com/@souvenir.kenangan" target="_blank" rel="noopener">TikTok @souvenir.kenangan</a></li>
+          <li><a href="https://www.threads.com/@souvenirkenangan.id" target="_blank" rel="noopener">Threads @souvenirkenangan.id</a></li>
+          <li><a href="https://maps.app.goo.gl/8vdTRAJRZkRD2Jua9" target="_blank" rel="noopener">Buka di Google Maps</a></li>
+        </ul>
       </div>
     </div>
-    <div class="fbottom">
+    <div class="kaki-bawah">
       <p>&copy; 2026 Souvenir Kenangan (Powered by PT Samudra Arga Mavendra)</p>
-      <p class="faddr">Yogyakarta, Indonesia</p>
+      <p>Yogyakarta, Indonesia</p>
     </div>
   </div>
 </footer>
 
-
-<dialog id="dlg" aria-label="Foto portofolio">
-  <img id="big" alt="">
-  <div class="dcap" id="dcap"></div>
-  <div class="dbar">
-    <button type="button" id="prev" aria-label="Foto sebelumnya">&larr; Sebelumnya</button>
-    <button type="button" id="close">Tutup</button>
-    <button type="button" id="next" aria-label="Foto berikutnya">Berikutnya &rarr;</button>
-  </div>
-</dialog>
-
-<script>
-/* Hanya untuk interaksi (filter dan perbesar foto). Semua foto dan keterangan sudah ada di HTML. */
-var $ = function(id){ return document.getElementById(id); };
-var tiles = Array.prototype.slice.call(document.querySelectorAll("#grid .tile")), vis = [], cur = 0;
-Array.prototype.forEach.call($("chips").children, function(b){
-  b.addEventListener("click", function(){
-    var kat = b.dataset.kat;
-    Array.prototype.forEach.call($("chips").children, function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-    tiles.forEach(function(t){ t.hidden = !(kat === "semua" || t.dataset.kat === kat); });
-  });
-});
-tiles.forEach(function(t){
-  t.addEventListener("click", function(){
-    vis = tiles.filter(function(x){ return !x.hidden; }); cur = vis.indexOf(t); show(); $("dlg").showModal();
-  });
-});
-function show(){
-  var t = vis[cur]; if (!t) return;
-  $("big").src = t.dataset.full; $("big").alt = t.dataset.judul;
-  $("dcap").textContent = t.dataset.judul + "  (" + (cur + 1) + "/" + vis.length + ")";
-}
-function step(d){ if (!vis.length) return; cur = (cur + d + vis.length) % vis.length; show(); }
-$("prev").addEventListener("click", function(){ step(-1); });
-$("next").addEventListener("click", function(){ step(1); });
-$("close").addEventListener("click", function(){ $("dlg").close(); });
-$("dlg").addEventListener("click", function(ev){ if (ev.target === $("dlg")) $("dlg").close(); });
-document.addEventListener("keydown", function(ev){
-  if (!$("dlg").open) return;
-  if (ev.key === "ArrowLeft") step(-1); else if (ev.key === "ArrowRight") step(1);
-});
-</script>
+<a class="wa-apung" href="https://wa.me/6288239885773?text=Halo%20Souvenir%20Kenangan%2C%20saya%20mau%20konsultasi%20soal%20souvenir%20custom." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span>WhatsApp</span></a>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>
