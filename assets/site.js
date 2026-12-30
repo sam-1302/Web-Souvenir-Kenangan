@@ -22,7 +22,7 @@
   function menu(buka){
     nav.classList.toggle("buka", buka);
     burger.setAttribute("aria-expanded", buka);
-    burger.setAttribute("aria-label", buka ? "Tutup menu" : "Buka menu");
+    burger.setAttribute("aria-label", window.SK ? SK.t(buka ? "Tutup menu" : "Buka menu") : (buka ? "Tutup menu" : "Buka menu"));
     document.body.style.overflow = buka ? "hidden" : "";
   }
   burger.addEventListener("click", function(){ menu(!nav.classList.contains("buka")); });
@@ -88,8 +88,9 @@
 
   /* ---- Jendela (dialog) ---- */
   function jendela(id, label){
-    var d = el("dialog", { id: id, "aria-label": label });
-    var x = el("button", { type: "button", "class": "tutup", "aria-label": "Tutup" }, "\u00d7");
+    var Tr = (window.SK && SK.t) || function(s){ return s; };
+    var d = el("dialog", { id: id, "aria-label": Tr(label) });
+    var x = el("button", { type: "button", "class": "tutup", "aria-label": Tr("Tutup") }, "\u00d7");
     x.addEventListener("click", function(){ d.close(); });
     d.addEventListener("click", function(e){ if (e.target === d) d.close(); });
     d.appendChild(x); document.body.appendChild(d);
@@ -106,16 +107,17 @@
     }
     var lama = satu(".isi", detail); if (lama) lama.remove();
     detail.dataset.hash = pakaiHash ? "1" : "";
+    var T = (window.SK && SK.t) || function(x){ return x; };
     var nama = satu("h3", k).textContent, isi = el("div", { "class": "isi" }), teks = el("div", { "class": "teks" }), dl = el("dl");
     var g = satu("img", k);
     isi.appendChild(el("img", { src: g.getAttribute("src"), alt: g.alt }));
     teks.appendChild(el("h2", {}, nama));
     teks.appendChild(el("p", {}, satu(".ket", k).textContent));
-    [["Kategori", k.dataset.namaKategori], ["Custom", satu(".custom", k).textContent.replace(/^Bisa custom: /, "")], ["Harga", "Hubungi kami. Harga mengikuti jumlah dan desain pesanan."]].forEach(function(b){
+    [[T("Kategori"), T(k.dataset.namaKategori)], [T("Custom"), satu(".custom", k).textContent.replace(/^(Bisa custom|Custom options): /, "")], [T("Harga"), T("Hubungi kami. Harga mengikuti jumlah dan desain pesanan.")]].forEach(function(b){
       var r = el("div"); r.appendChild(el("dt", {}, b[0])); r.appendChild(el("dd", {}, b[1])); dl.appendChild(r);
     });
     teks.appendChild(dl);
-    teks.appendChild(el("a", { "class": "btn", target: "_blank", rel: "noopener", href: satu("[data-harga]", k).href }, "Tanya harga via WhatsApp"));
+    teks.appendChild(el("a", { "class": "btn", target: "_blank", rel: "noopener", href: satu("[data-harga]", k).href }, T("Tanya harga via WhatsApp")));
     isi.appendChild(teks); detail.appendChild(isi); detail.showModal(); detail.scrollTop = 0;
     if (pakaiHash) gantiHash("#" + k.id);
   }
@@ -147,7 +149,7 @@
         var cocok = (kategori === "semua" || k.dataset.kategori === kategori) && kata.every(function(w){ return isi.indexOf(w) > -1; });
         k.hidden = !cocok; if (cocok) n++;
       });
-      satu(".jumlah").textContent = n ? n + " produk" : "";
+      satu(".jumlah").textContent = n ? n + " " + ((window.SK && SK.lang === "en") ? "products" : "produk") : "";
       kosong.hidden = n > 0;
       var topik = kotak.value.trim() || (satu('.saring [aria-pressed="true"]') || {}).textContent;
       satu("a", kosong).href = WA + encodeURIComponent("Halo Souvenir Kenangan, saya mencari " + topik + ". Apakah tersedia?");
@@ -174,12 +176,12 @@
     });
     function lihat(){
       var k = tampil[i], n = satu(".nama", k).textContent;
-      foto.src = k.dataset.penuh; foto.alt = n; nama.textContent = n + " (" + (i + 1) + " dari " + tampil.length + ")";
+      foto.src = k.dataset.penuh; foto.alt = n; nama.textContent = n + " (" + (i + 1) + " " + ((window.SK && SK.lang === "en") ? "of" : "dari") + " " + tampil.length + ")";
     }
     function geser(d){ i = (i + d + tampil.length) % tampil.length; lihat(); }
     function buat(){
       lampu = jendela("lampu", "Foto portfolio");
-      var f = el("figure"), c = el("figcaption"), a = el("button", { type: "button", "class": "geser", "aria-label": "Foto sebelumnya" }, "\u2039"), b = el("button", { type: "button", "class": "geser", "aria-label": "Foto berikutnya" }, "\u203a");
+      var f = el("figure"), c = el("figcaption"), a = el("button", { type: "button", "class": "geser", "aria-label": ((window.SK && SK.t) ? SK.t("Foto sebelumnya") : "Foto sebelumnya") }, "\u2039"), b = el("button", { type: "button", "class": "geser", "aria-label": ((window.SK && SK.t) ? SK.t("Foto berikutnya") : "Foto berikutnya") }, "\u203a");
       foto = el("img", { alt: "" }); nama = el("span", { "aria-live": "polite" });
       a.addEventListener("click", function(){ geser(-1); }); b.addEventListener("click", function(){ geser(1); });
       [a, nama, b].forEach(function(x){ c.appendChild(x); });
@@ -200,8 +202,8 @@
   /* ---- Salin nomor rekening ---- */
   semua("[data-salin]").forEach(function(b){
     b.addEventListener("click", function(){
-      var gagal = function(){ b.textContent = "Tekan lama angkanya"; };
-      try { navigator.clipboard.writeText(b.dataset.salin).then(function(){ b.textContent = "Tersalin"; setTimeout(function(){ b.textContent = "Salin nomor"; }, 2500); }, gagal); }
+      var gagal = function(){ b.textContent = (window.SK ? SK.t("Tekan lama angkanya") : "Tekan lama angkanya"); };
+      try { navigator.clipboard.writeText(b.dataset.salin).then(function(){ b.textContent = (window.SK ? SK.t("Tersalin") : "Tersalin"); setTimeout(function(){ b.textContent = (window.SK ? SK.t("Salin") : "Salin"); }, 2500); }, gagal); }
       catch (e) { gagal(); }
     });
   });

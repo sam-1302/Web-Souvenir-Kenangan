@@ -54,3 +54,10 @@ Di `index.html`, cari `Roda foto`. Ada 10 foto yang ditulis dua kali supaya ling
 
 ## Menambah logo klien
 Setiap baris logo ditulis dua kali supaya gerakannya menyambung. Tambahkan `<li>` baru di kedua daftar pada baris yang sama.
+
+
+## Bahasa Indonesia / English
+Teks asli Indonesia ada di HTML. Terjemahan Inggris ada di `assets/i18n.js` (daftar `EN`: kiri teks Indonesia persis seperti di HTML, kanan terjemahannya). Kalau mengubah teks di HTML, ubah juga di daftar itu supaya versi Inggrisnya ikut berubah.
+
+## Foto hero
+Foto latar judul: `foto/hero-bg.jpg` (desktop) dan `foto/hero-bg-sm.jpg` (HP). Ganti dengan foto lain dengan nama file sama.
