@@ -40,35 +40,6 @@
     tanda.forEach(function(e){ amati.observe(e); });
   }
 
-  /* ---- Roda foto di hero: berputar pelan, bisa digeser ---- */
-  var roda = satu(".roda");
-  if (roda) (function(){
-    var putar = satu(".roda-putar", roda), sudut = 0, dorong = 0, pegang = null, geser = 0, lalu = 0, terlihat = true, singgah = false;
-    function gambar(){ putar.style.transform = "rotate(" + sudut + "deg)"; }
-    function langkah(t){
-      var dt = Math.min(50, t - lalu); lalu = t;
-      if (terlihat && pegang === null) {
-        sudut += dorong * dt; dorong *= Math.pow(.996, dt);
-        if (!tenang && !singgah) sudut -= dt * .0022;
-        gambar();
-      }
-      requestAnimationFrame(langkah);
-    }
-    requestAnimationFrame(langkah);
-    if ("IntersectionObserver" in window) new IntersectionObserver(function(e){ terlihat = e[0].isIntersecting; }).observe(roda);
-    roda.addEventListener("mouseenter", function(){ singgah = true; });
-    roda.addEventListener("mouseleave", function(){ singgah = false; });
-    roda.addEventListener("dragstart", function(e){ e.preventDefault(); });
-    roda.addEventListener("pointerdown", function(e){ pegang = e.clientX; geser = 0; dorong = 0; });
-    addEventListener("pointermove", function(e){
-      if (pegang === null) return;
-      var d = (e.clientX - pegang) * 57.3 / (satu("a", roda).offsetWidth * 4.15);
-      geser += Math.abs(e.clientX - pegang); pegang = e.clientX; sudut += d; dorong = d / 16; gambar();
-    });
-    ["pointerup", "pointercancel"].forEach(function(n){ addEventListener(n, function(){ pegang = null; }); });
-    roda.addEventListener("click", function(e){ if (geser > 8) e.preventDefault(); });
-  })();
-
   /* ---- Daftar kategori: foto mengikuti nama yang disorot ---- */
   var kat = semua(".kategori li");
   kat.forEach(function(k){
