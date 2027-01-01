@@ -1,0 +1,89 @@
+# Panel admin Souvenir Kenangan (Pages CMS). Buka: https://app.pagescms.org
+# Lihat PANDUAN.md bagian "Panel admin".
+media:
+  input: foto
+  output: /foto
+
+content:
+  - name: produk
+    label: Produk (Katalog dan Produk Unggulan)
+    type: file
+    path: data/produk.json
+    fields:
+      - name: produk
+        label: Daftar produk
+        type: object
+        list: true
+        fields:
+          - { name: nama, label: Nama produk, type: string, required: true }
+          - { name: kategori, label: Kategori, type: string, required: true, description: "Tulis PERSIS seperti nama kategori di menu Kategori. Nama baru akan otomatis menjadi kategori baru." }
+          - { name: foto, label: Foto produk, type: image, description: "Format JPG. Lebar sekitar 720-1000 px dan di bawah 300 KB. Kompres dulu di squoosh.app." }
+          - { name: posisi, label: Posisi fokus foto (opsional), type: string, description: "Contoh: 50% 45%. Kosongkan jika tidak perlu." }
+          - { name: ket, label: Keterangan singkat, type: text }
+          - { name: custom, label: "Bisa custom (contoh: logo, warna, nama)", type: string }
+          - name: spesifikasi
+            label: Spesifikasi
+            type: object
+            list: true
+            fields:
+              - { name: label, label: "Nama spesifikasi (contoh: Ukuran)", type: string }
+              - { name: nilai, label: "Isi (contoh: 10 x 20 cm)", type: string }
+              - { name: label_en, label: "Nama spesifikasi (English)", type: string }
+              - { name: nilai_en, label: "Isi (English)", type: string }
+          - { name: harga, label: "Harga (opsional, contoh: Mulai Rp 5.000)", type: string, description: "Kosong = tampil 'Hubungi kami'." }
+          - { name: urutan_beranda, label: "Produk unggulan di beranda (nomor urut)", type: number, description: "Isi 1, 2, 3 dst agar tampil di Produk Unggulan beranda. Kosongkan jika tidak." }
+          - { name: cari, label: "Kata kunci pencarian", type: string, description: "Contoh: wedding nikah kampus. Membantu kotak pencarian." }
+          - { name: id, label: "ID (opsional)", type: string, description: "Kosongkan untuk produk baru. Jangan diubah untuk produk lama." }
+          - { name: nama_en, label: Nama produk (English), type: string }
+          - { name: ket_en, label: Keterangan (English), type: text }
+          - { name: custom_en, label: Bisa custom (English), type: string }
+          - { name: harga_en, label: Harga (English), type: string }
+          - { name: foto_kecil, label: "Foto kecil (teknis, biarkan)", type: image }
+          - { name: lebar, label: "Lebar foto (teknis, biarkan)", type: number }
+          - { name: tinggi, label: "Tinggi foto (teknis, biarkan)", type: number }
+
+  - name: kategori
+    label: Kategori
+    type: file
+    path: data/kategori.json
+    fields:
+      - name: kategori
+        label: Daftar kategori (urutan = urutan tampil)
+        type: object
+        list: true
+        fields:
+          - { name: nama, label: Nama kategori, type: string, required: true }
+          - { name: nama_en, label: Nama kategori (English), type: string }
+          - { name: foto, label: "Foto kategori di beranda (kosong = foto produk pertama, atau 'Foto contoh dikirim lewat WhatsApp')", type: image }
+          - { name: posisi, label: Posisi fokus foto (opsional), type: string }
+          - { name: slug, label: "Kode tautan (jangan diubah untuk kategori lama)", type: string }
+          - { name: foto_kecil, label: "Foto kecil (teknis, biarkan)", type: image }
+          - { name: lebar, label: "Lebar foto (teknis, biarkan)", type: number }
+          - { name: tinggi, label: "Tinggi foto (teknis, biarkan)", type: number }
+
+  - name: portofolio
+    label: Portofolio
+    type: file
+    path: data/portofolio.json
+    fields:
+      - name: karya
+        label: Foto portofolio
+        type: object
+        list: true
+        fields:
+          - { name: nama, label: Nama / keterangan foto, type: string, required: true }
+          - name: kategori
+            label: Jenis
+            type: select
+            required: true
+            options:
+              values:
+                - { value: wedding, label: Wedding }
+                - { value: corporate, label: Corporate }
+                - { value: event, label: Event }
+                - { value: custom, label: Custom Gift }
+          - { name: foto, label: Foto, type: image, description: "JPG, sekitar 720-1000 px, di bawah 300 KB." }
+          - { name: nama_en, label: Nama (English), type: string }
+          - { name: foto_kecil, label: "Foto kecil (teknis, biarkan)", type: image }
+          - { name: lebar, label: "Lebar foto (teknis, biarkan)", type: number }
+          - { name: tinggi, label: "Tinggi foto (teknis, biarkan)", type: number }
