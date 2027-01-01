@@ -3,7 +3,7 @@
    kiri = teks Indonesia persis seperti di HTML, kanan = terjemahannya. Kalau mengubah teks di HTML, ubah juga di sini. */
 (function(){
   "use strict";
-  var EN = {
+  var EN = {"Partner souvenir terpercaya untuk berbagai momen spesial Anda, mulai dari pernikahan, corporate, hingga event lainnya.": "A trusted souvenir partner for all your special moments, from weddings and corporate events to many other occasions.", "Navigasi": "Navigation", "Informasi": "Information", "Hubungi Kami": "Contact Us", "Cara Pemesanan": "How to Order","Partner Souvenir & Merchandise untuk Setiap Momen.": "Your Souvenir & Merchandise Partner for Every Moment.", "Kapasitas produksi / bulan": "Production capacity / month", "Pilihan harga mulai": "Prices start from", "Rp1.000-an": "Rp1,000+", "Sleman, Yogyakarta": "Sleman, Yogyakarta","Partner": "Your", "Souvenir & Merchandise": "Souvenir & Merchandise", "untuk Setiap Momen.": "Partner for Every Moment.", "Kami menghadirkan souvenir dan merchandise custom berkualitas untuk pernikahan, perusahaan, dan berbagai acara spesial.": "We deliver quality custom souvenirs and merchandise for weddings, companies, and all kinds of special occasions.", "Kapasitas produksi per bulan": "Monthly production capacity", "Harga mulai dari": "Prices start from", "Lokasi kami": "Our location",
  "Langsung ke isi": "Skip to content",
  "Tentang Kami": "About Us",
  "Katalog Produk": "Product Catalog",
