@@ -196,6 +196,7 @@
  "Foto berikutnya": "Next photo",
  "Foto portfolio": "Portfolio photo"
 };
+  if (window.SK_EXTRA) for (var kx in window.SK_EXTRA) if (Object.prototype.hasOwnProperty.call(window.SK_EXTRA, kx)) EN[kx] = window.SK_EXTRA[kx];
   var RULES = [
     [/^Detail (.+)$/, function(m, t){ return "Details of " + t(m[1]); }],
     [/^Tanya harga (.+) via WhatsApp$/, function(m, t){ return "Ask for the price of " + t(m[1]) + " via WhatsApp"; }],

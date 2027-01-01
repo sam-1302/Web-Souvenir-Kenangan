@@ -84,7 +84,12 @@
     isi.appendChild(el("img", { src: g.getAttribute("src"), alt: g.alt }));
     teks.appendChild(el("h2", {}, nama));
     teks.appendChild(el("p", {}, satu(".ket", k).textContent));
-    [[T("Kategori"), T(k.dataset.namaKategori)], [T("Custom"), satu(".custom", k).textContent.replace(/^(Bisa custom|Custom options): /, "")], [T("Harga"), T("Hubungi kami. Harga mengikuti jumlah dan desain pesanan.")]].forEach(function(b){
+    var baris = [[T("Kategori"), T(k.dataset.namaKategori)]];
+    var cu = satu(".custom", k), cuIsi = cu ? cu.textContent.replace(/^(Bisa custom|Custom options): ?/, "").trim() : "";
+    if (cuIsi) baris.push([T("Custom"), cuIsi]);
+    semua(".spek li", k).forEach(function(li){ baris.push([T(satu("b", li).textContent), T(satu("span", li).textContent)]); });
+    baris.push([T("Harga"), k.dataset.hargaTeks ? T(k.dataset.hargaTeks) : T("Hubungi kami. Harga mengikuti jumlah dan desain pesanan.")]);
+    baris.forEach(function(b){
       var r = el("div"); r.appendChild(el("dt", {}, b[0])); r.appendChild(el("dd", {}, b[1])); dl.appendChild(r);
     });
     teks.appendChild(dl);

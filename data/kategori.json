@@ -1,0 +1,104 @@
+{
+  "kategori": [
+    {
+      "slug": "mug",
+      "nama": "Mug, Gelas & Cangkir",
+      "nama_en": "Mugs, Glasses & Cups",
+      "foto": "foto/rs.jpg",
+      "foto_kecil": "foto/kecil/rs.webp",
+      "posisi": "50% 45%",
+      "lebar": 720,
+      "tinggi": 540
+    },
+    {
+      "slug": "tumbler",
+      "nama": "Tumbler",
+      "nama_en": "Tumbler",
+      "foto": "foto/ugm.jpg",
+      "foto_kecil": "foto/kecil/ugm.webp",
+      "posisi": "50% 70%",
+      "lebar": 720,
+      "tinggi": 960
+    },
+    {
+      "slug": "payung",
+      "nama": "Payung",
+      "nama_en": "Umbrellas",
+      "foto": "foto/umb.jpg",
+      "foto_kecil": "foto/kecil/umb.webp",
+      "posisi": "60% 40%",
+      "lebar": 720,
+      "tinggi": 540
+    },
+    {
+      "slug": "pouch",
+      "nama": "Pouch",
+      "nama_en": "Pouch",
+      "foto": "foto/pouch.jpg",
+      "foto_kecil": "foto/kecil/pouch.webp",
+      "posisi": "45% 45%",
+      "lebar": 720,
+      "tinggi": 960
+    },
+    {
+      "slug": "tote-bag",
+      "nama": "Tote Bag & Handbag",
+      "nama_en": "Tote Bags & Handbags",
+      "foto": "foto/livin.jpg",
+      "foto_kecil": "foto/kecil/livin.webp",
+      "posisi": "50% 65%",
+      "lebar": 720,
+      "tinggi": 960
+    },
+    {
+      "slug": "piring-mangkok",
+      "nama": "Piring & Mangkok",
+      "nama_en": "Plates & Bowls",
+      "foto": "foto/bowl.jpg",
+      "foto_kecil": "foto/kecil/bowl.webp",
+      "posisi": "",
+      "lebar": 720,
+      "tinggi": 960
+    },
+    {
+      "slug": "home-appliance",
+      "nama": "Home Appliance",
+      "nama_en": "Home Appliances",
+      "foto": "foto/cutlery.jpg",
+      "foto_kecil": "foto/kecil/cutlery.webp",
+      "posisi": "",
+      "lebar": 720,
+      "tinggi": 960
+    },
+    {
+      "slug": "stationery",
+      "nama": "Alat Tulis & Stationery",
+      "nama_en": "Stationery",
+      "foto": "foto/smap.jpg",
+      "foto_kecil": "foto/kecil/smap.webp",
+      "posisi": "50% 60%",
+      "lebar": 720,
+      "tinggi": 960
+    },
+    {
+      "slug": "dompet",
+      "nama": "Dompet & Card Holder",
+      "nama_en": "Wallets & Card Holders",
+      "foto": "",
+      "foto_kecil": "",
+      "posisi": "",
+      "lebar": 0,
+      "tinggi": 0
+    },
+    {
+      "slug": "aksesoris",
+      "nama": "Aksesoris & Souvenir Lainnya",
+      "nama_en": "Accessories & Other Souvenirs",
+      "foto": "foto/key.jpg",
+      "foto_kecil": "foto/kecil/key.webp",
+      "posisi": "40% 50%",
+      "lebar": 720,
+      "tinggi": 540
+    }
+  ]
+}

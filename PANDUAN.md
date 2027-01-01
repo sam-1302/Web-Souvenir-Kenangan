@@ -61,3 +61,23 @@ Teks asli Indonesia ada di HTML. Terjemahan Inggris ada di `assets/i18n.js` (daf
 
 ## Foto hero
 Foto latar judul: `foto/hero-bg.jpg` (desktop) dan `foto/hero-bg-sm.jpg` (HP). Ganti dengan foto lain dengan nama file sama.
+
+
+## Panel admin (tambah produk, kategori, portofolio tanpa edit kode)
+Semua isi katalog, Produk Unggulan, kategori, dan portofolio sekarang dibaca dari tiga file di folder `data/`
+(`produk.json`, `kategori.json`, `portofolio.json`). Kamu bisa mengisinya lewat panel admin gratis Pages CMS:
+
+1. Buka https://app.pagescms.org dan login dengan akun GitHub yang memegang repo website.
+2. Pilih repo website, lalu branch utama. Konfigurasi formulir sudah ada di file `.pages.yml` di folder utama.
+3. Menu "Produk", "Kategori", dan "Portofolio" muncul. Klik, tambah item, unggah foto, lalu Save.
+   Perubahan tersimpan ke GitHub dan website ikut berubah dalam 1-2 menit.
+
+Aturan singkat:
+- Foto: JPG, lebar 720-1000 px, di bawah 300 KB (kompres dulu di squoosh.app). Foto besar membuat website lambat.
+- Kategori produk ditulis persis sama dengan nama di menu Kategori. Nama baru otomatis menjadi kategori baru.
+- Spesifikasi tampil di jendela "Detail produk". Isi hanya yang perlu (ukuran, bahan, minimal order, dll).
+- Produk tampil di Produk Unggulan beranda jika kolom "nomor urut" diisi (1, 2, 3 ...).
+- Kolom English boleh kosong; kalau kosong, versi English memakai teks Indonesia.
+- Kolom bertanda "teknis, biarkan" jangan dihapus untuk produk lama.
+- Tanpa panel admin, kamu juga bisa mengedit file `data/*.json` langsung di GitHub.
+- Jika file data gagal dibaca, halaman memakai isi HTML bawaan.
