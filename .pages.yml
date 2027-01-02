@@ -78,11 +78,13 @@ content:
             required: true
             options:
               values:
-                - { value: wedding, label: Wedding }
-                - { value: corporate, label: Corporate }
-                - { value: event, label: Event }
-                - { value: custom, label: Custom Gift }
+                - { value: personal, label: Personal Event }
+                - { value: corporate, label: General Corporate }
+                - { value: government, label: Government Event }
+                - { value: sekolah, label: School/Campus Event }
+                - { value: other, label: Other }
           - { name: foto, label: Foto, type: image, description: "JPG, sekitar 720-1000 px, di bawah 300 KB." }
+          - { name: urutan_beranda, label: "Tampil di beranda (nomor urut)", type: number, description: "Isi 1, 2, 3 dst untuk tampil di galeri beranda. Kosongkan jika hanya di halaman Portfolio." }
           - { name: nama_en, label: Nama (English), type: string }
           - { name: foto_kecil, label: "Foto kecil (teknis, biarkan)", type: image }
           - { name: lebar, label: "Lebar foto (teknis, biarkan)", type: number }
