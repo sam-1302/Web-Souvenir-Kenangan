@@ -4,6 +4,14 @@
       "nama": "Payung Transparan",
       "kategori": "Payung",
       "foto": "/foto/souvenir_kenangan_katalog_payung.jpg",
+      "spesifikasi": [
+        {
+          "label": "Ukuran",
+          "nilai": "92 x 72 Cm",
+          "label_en": "Size",
+          "nilai_en": "92 x 72 Cm"
+        }
+      ],
       "nama_en": "Transparent Umbrella"
     }
   ]
