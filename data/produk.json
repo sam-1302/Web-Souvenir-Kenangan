@@ -1,3 +1,10 @@
 {
-  "produk": []
+  "produk": [
+    {
+      "nama": "Payung Transparan",
+      "kategori": "Payung",
+      "foto": "/foto/souvenir_kenangan_katalog_payung.jpg",
+      "nama_en": "Transparent Umbrella"
+    }
+  ]
 }
