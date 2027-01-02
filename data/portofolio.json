@@ -2,169 +2,183 @@
   "karya": [
     {
       "nama": "Mug custom UIN Sunan Kalijaga",
-      "kategori": "corporate",
-      "foto": "/foto/uin.jpg",
-      "foto_kecil": "/foto/kecil/uin.webp",
+      "kategori": "sekolah",
+      "foto": "foto/uin.jpg",
+      "foto_kecil": "foto/kecil/uin.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": 2
     },
     {
       "nama": "Mug custom Rumah Sakit Permata Hati",
       "kategori": "corporate",
-      "foto": "/foto/rs.jpg",
-      "foto_kecil": "/foto/kecil/rs.webp",
+      "foto": "foto/rs.jpg",
+      "foto_kecil": "foto/kecil/rs.webp",
       "lebar": 720,
-      "tinggi": 540
+      "tinggi": 540,
+      "urutan_beranda": null
     },
     {
       "nama": "Box souvenir pernikahan",
-      "kategori": "wedding",
-      "foto": "/foto/box.jpg",
-      "foto_kecil": "/foto/kecil/box.webp",
+      "kategori": "personal",
+      "foto": "foto/box.jpg",
+      "foto_kecil": "foto/kecil/box.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": 1
     },
     {
       "nama": "Botol minum custom UGM",
-      "kategori": "corporate",
-      "foto": "/foto/ugm.jpg",
-      "foto_kecil": "/foto/kecil/ugm.webp",
+      "kategori": "sekolah",
+      "foto": "foto/ugm.jpg",
+      "foto_kecil": "foto/kecil/ugm.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": 5
     },
     {
       "nama": "Toples kaca custom Hestia Hotels",
       "kategori": "corporate",
-      "foto": "/foto/hestia.jpg",
-      "foto_kecil": "/foto/kecil/hestia.webp",
+      "foto": "foto/hestia.jpg",
+      "foto_kecil": "foto/kecil/hestia.webp",
       "lebar": 720,
-      "tinggi": 540
+      "tinggi": 540,
+      "urutan_beranda": 9
     },
     {
       "nama": "Sendok garpu souvenir pernikahan",
-      "kategori": "wedding",
-      "foto": "/foto/cutlery.jpg",
-      "foto_kecil": "/foto/kecil/cutlery.webp",
+      "kategori": "personal",
+      "foto": "foto/cutlery.jpg",
+      "foto_kecil": "foto/kecil/cutlery.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": 8
     },
     {
       "nama": "Tote bag custom Livin' by Mandiri",
       "kategori": "corporate",
-      "foto": "/foto/livin.jpg",
-      "foto_kecil": "/foto/kecil/livin.webp",
+      "foto": "foto/livin.jpg",
+      "foto_kecil": "foto/kecil/livin.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": 11
     },
     {
       "nama": "Mug custom motif ayam jago",
-      "kategori": "custom",
-      "foto": "/foto/rooster.jpg",
-      "foto_kecil": "/foto/kecil/rooster.webp",
+      "kategori": "other",
+      "foto": "foto/rooster.jpg",
+      "foto_kecil": "foto/kecil/rooster.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": null
     },
     {
       "nama": "Lilin souvenir pernikahan",
-      "kategori": "wedding",
-      "foto": "/foto/candle.jpg",
-      "foto_kecil": "/foto/kecil/candle.webp",
+      "kategori": "personal",
+      "foto": "foto/candle.jpg",
+      "foto_kecil": "foto/kecil/candle.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": null
     },
     {
       "nama": "Kipas custom Urologi FK-KMK UGM",
-      "kategori": "corporate",
-      "foto": "/foto/urologi.jpg",
-      "foto_kecil": "/foto/kecil/urologi.webp",
+      "kategori": "sekolah",
+      "foto": "foto/urologi.jpg",
+      "foto_kecil": "foto/kecil/urologi.webp",
       "lebar": 720,
-      "tinggi": 788
+      "tinggi": 788,
+      "urutan_beranda": 7
     },
     {
       "nama": "Gantungan kunci souvenir pernikahan",
-      "kategori": "wedding",
-      "foto": "/foto/key.jpg",
-      "foto_kecil": "/foto/kecil/key.webp",
+      "kategori": "personal",
+      "foto": "foto/key.jpg",
+      "foto_kecil": "foto/kecil/key.webp",
       "lebar": 720,
-      "tinggi": 540
+      "tinggi": 540,
+      "urutan_beranda": null
     },
     {
       "nama": "Notebook custom dengan pulpen",
-      "kategori": "corporate",
-      "foto": "/foto/smap.jpg",
-      "foto_kecil": "/foto/kecil/smap.webp",
+      "kategori": "other",
+      "foto": "foto/smap.jpg",
+      "foto_kecil": "foto/kecil/smap.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": null
     },
     {
       "nama": "Mangkok custom berukir emas",
-      "kategori": "event",
-      "foto": "/foto/bowl.jpg",
-      "foto_kecil": "/foto/kecil/bowl.webp",
+      "kategori": "personal",
+      "foto": "foto/bowl.jpg",
+      "foto_kecil": "foto/kecil/bowl.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": null
     },
     {
       "nama": "Botol custom dengan kemasan mika",
-      "kategori": "corporate",
-      "foto": "/foto/musimpro.jpg",
-      "foto_kecil": "/foto/kecil/musimpro.webp",
+      "kategori": "other",
+      "foto": "foto/musimpro.jpg",
+      "foto_kecil": "foto/kecil/musimpro.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": 12
     },
     {
       "nama": "Cermin dan sachet souvenir pernikahan",
-      "kategori": "wedding",
-      "foto": "/foto/mirror.jpg",
-      "foto_kecil": "/foto/kecil/mirror.webp",
+      "kategori": "personal",
+      "foto": "foto/mirror.jpg",
+      "foto_kecil": "foto/kecil/mirror.webp",
       "lebar": 720,
-      "tinggi": 540
+      "tinggi": 540,
+      "urutan_beranda": 4
     },
     {
       "nama": "Pouch batik custom",
-      "kategori": "event",
-      "foto": "/foto/pouch.jpg",
-      "foto_kecil": "/foto/kecil/pouch.webp",
+      "kategori": "personal",
+      "foto": "foto/pouch.jpg",
+      "foto_kecil": "foto/kecil/pouch.webp",
       "lebar": 720,
-      "tinggi": 960
+      "tinggi": 960,
+      "urutan_beranda": null
     },
     {
       "nama": "Bingkisan anyaman dan mug enamel",
-      "kategori": "event",
-      "foto": "/foto/woven.jpg",
-      "foto_kecil": "/foto/kecil/woven.webp",
+      "kategori": "personal",
+      "foto": "foto/woven.jpg",
+      "foto_kecil": "foto/kecil/woven.webp",
       "lebar": 720,
-      "tinggi": 540
+      "tinggi": 540,
+      "urutan_beranda": 6
     },
     {
       "nama": "Payung custom peringatan",
-      "kategori": "event",
-      "foto": "/foto/umb.jpg",
-      "foto_kecil": "/foto/kecil/umb.webp",
+      "kategori": "personal",
+      "foto": "foto/umb.jpg",
+      "foto_kecil": "foto/kecil/umb.webp",
       "lebar": 720,
-      "tinggi": 540
+      "tinggi": 540,
+      "urutan_beranda": 3
     },
     {
       "nama": "Kipas batik custom",
-      "kategori": "custom",
-      "foto": "/foto/fan.jpg",
-      "foto_kecil": "/foto/kecil/fan.webp",
+      "kategori": "other",
+      "foto": "foto/fan.jpg",
+      "foto_kecil": "foto/kecil/fan.webp",
       "lebar": 720,
-      "tinggi": 540
+      "tinggi": 540,
+      "urutan_beranda": 10
     },
     {
       "nama": "Kotak hitam souvenir dengan tag",
-      "kategori": "event",
-      "foto": "/foto/tube.jpg",
-      "foto_kecil": "/foto/kecil/tube.webp",
+      "kategori": "other",
+      "foto": "foto/tube.jpg",
+      "foto_kecil": "foto/kecil/tube.webp",
       "lebar": 720,
-      "tinggi": 540
-    },
-    {
-      "nama": "Termos Set (Custom Paper Bag)",
-      "kategori": "event",
-      "foto": "/foto/Blue Baby Celebration Gift Set.jpg",
-      "nama_en": "Termos Set (Custom Paper Bag)"
+      "tinggi": 540,
+      "urutan_beranda": null
     }
   ]
 }

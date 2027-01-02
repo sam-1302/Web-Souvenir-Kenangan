@@ -81,3 +81,7 @@ Aturan singkat:
 - Kolom bertanda "teknis, biarkan" jangan dihapus untuk produk lama.
 - Tanpa panel admin, kamu juga bisa mengedit file `data/*.json` langsung di GitHub.
 - Jika file data gagal dibaca, halaman memakai isi HTML bawaan.
+
+## Kategori portfolio
+Jenis portfolio: Personal Event, General Corporate, Government Event, School/Campus Event, Other. Tombol saring hanya menampilkan jenis yang punya foto.
+Foto di beranda adalah foto portfolio yang kolom "Tampil di beranda (nomor urut)"-nya diisi.

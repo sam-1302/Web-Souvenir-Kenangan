@@ -16,6 +16,7 @@
     if (o.lebar && o.tinggi) a += ' width="' + (+o.lebar) + '" height="' + (+o.tinggi) + '"';
     return "<img" + a + ' alt="' + esc(o.alt != null ? o.alt : o.nama) + '" loading="lazy"' + (o.posisi ? ' style="object-position:' + esc(o.posisi) + '"' : "") + (extra || "") + ">";
   }
+  var JENIS = [{ slug: "personal", nama: "Personal Event" }, { slug: "corporate", nama: "General Corporate" }, { slug: "government", nama: "Government Event" }, { slug: "sekolah", nama: "School/Campus Event" }, { slug: "other", nama: "Other" }];
   var extra = {};   // terjemahan Inggris dari data, dipakai i18n.js
   function terj(id, en){ id = norm(id); en = norm(en); if (id && en) extra[id] = en; }
 
@@ -84,11 +85,18 @@
 
     var galeri = document.querySelector(".galeri");
     if (galeri && karya) {
-      galeri.innerHTML = karya.filter(function(o){ return o && o.foto; }).map(function(o){
+      var beranda = document.body.classList.contains("beranda");
+      var daftarKarya = karya.filter(function(o){ return o && o.foto; });
+      if (beranda) daftarKarya = daftarKarya.filter(function(o){ return +o.urutan_beranda > 0; }).sort(function(a, b){ return a.urutan_beranda - b.urutan_beranda; });
+      galeri.innerHTML = daftarKarya.map(function(o){
         terj(o.nama, o.nama_en);
-        return '<button type="button" class="karya" data-kategori="' + esc(o.kategori || "custom") + '" data-penuh="' + esc(path(o.foto)) + '"><span class="foto">' +
+        return '<button type="button" class="karya" data-kategori="' + esc(o.kategori || "other") + '" data-penuh="' + esc(path(o.foto)) + '"><span class="foto">' +
           gambar({ foto: o.foto, foto_kecil: o.foto_kecil, lebar: o.lebar, tinggi: o.tinggi, nama: o.nama }, "(max-width:820px) 46vw, 320px") + '</span><span class="nama">' + esc(o.nama) + "</span></button>";
       }).join("");
+      var pakai = {}; daftarKarya.forEach(function(o){ pakai[o.kategori || "other"] = true; });
+      var sg = document.querySelector(".saring");
+      if (sg) sg.innerHTML = '<button type="button" data-saring="semua" aria-pressed="true">Semua</button>' +
+        JENIS.filter(function(x){ return pakai[x.slug]; }).map(function(x){ return '<button type="button" data-saring="' + x.slug + '" aria-pressed="false">' + x.nama + "</button>"; }).join("");
     }
   }
 
