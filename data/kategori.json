@@ -2,8 +2,8 @@
   "kategori": [
     {
       "slug": "mug",
-      "nama": "Mug, Gelas & Cangkir",
-      "nama_en": "Mugs, Glasses & Cups",
+      "nama": "Gelas, Mug, & Cangkir",
+      "nama_en": "Glasses, Mugs & Cups",
       "foto": "foto/rs.jpg",
       "foto_kecil": "foto/kecil/rs.webp",
       "posisi": "50% 45%",
@@ -42,13 +42,23 @@
     },
     {
       "slug": "tote-bag",
-      "nama": "Tote Bag & Handbag",
-      "nama_en": "Tote Bags & Handbags",
+      "nama": "Hand bag & Tote bag",
+      "nama_en": "Handbags & Tote Bags",
       "foto": "foto/livin.jpg",
       "foto_kecil": "foto/kecil/livin.webp",
       "posisi": "50% 65%",
       "lebar": 720,
       "tinggi": 960
+    },
+    {
+      "slug": "dompet",
+      "nama": "Dompet & Cardholder",
+      "nama_en": "Wallets & Cardholders",
+      "foto": "",
+      "foto_kecil": "",
+      "posisi": "",
+      "lebar": 0,
+      "tinggi": 0
     },
     {
       "slug": "piring-mangkok",
@@ -71,9 +81,9 @@
       "tinggi": 960
     },
     {
-      "slug": "stationery",
-      "nama": "Alat Tulis & Stationery",
-      "nama_en": "Stationery",
+      "slug": "seminar-kit",
+      "nama": "Seminar Kit",
+      "nama_en": "Seminar Kit",
       "foto": "foto/smap.jpg",
       "foto_kecil": "foto/kecil/smap.webp",
       "posisi": "50% 60%",
@@ -81,19 +91,9 @@
       "tinggi": 960
     },
     {
-      "slug": "dompet",
-      "nama": "Dompet & Card Holder",
-      "nama_en": "Wallets & Card Holders",
-      "foto": "",
-      "foto_kecil": "",
-      "posisi": "",
-      "lebar": 0,
-      "tinggi": 0
-    },
-    {
-      "slug": "aksesoris",
-      "nama": "Aksesoris & Souvenir Lainnya",
-      "nama_en": "Accessories & Other Souvenirs",
+      "slug": "lain-lain",
+      "nama": "Lain-lain",
+      "nama_en": "Others",
       "foto": "foto/key.jpg",
       "foto_kecil": "foto/kecil/key.webp",
       "posisi": "40% 50%",

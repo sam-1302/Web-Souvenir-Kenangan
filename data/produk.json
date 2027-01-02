@@ -3,7 +3,7 @@
     {
       "id": "mug-uin-sunan-kalijaga",
       "nama": "Mug custom UIN Sunan Kalijaga",
-      "kategori": "Mug, Gelas & Cangkir",
+      "kategori": "Gelas, Mug, & Cangkir",
       "foto": "foto/uin.jpg",
       "foto_kecil": "foto/kecil/uin.webp",
       "posisi": "50% 70%",
@@ -22,7 +22,7 @@
     {
       "id": "mug-rumah-sakit-permata-hati",
       "nama": "Mug custom Rumah Sakit Permata Hati",
-      "kategori": "Mug, Gelas & Cangkir",
+      "kategori": "Gelas, Mug, & Cangkir",
       "foto": "foto/rs.jpg",
       "foto_kecil": "foto/kecil/rs.webp",
       "posisi": "55% 50%",
@@ -41,7 +41,7 @@
     {
       "id": "box-souvenir-pernikahan",
       "nama": "Box souvenir pernikahan",
-      "kategori": "Aksesoris & Souvenir Lainnya",
+      "kategori": "Lain-lain",
       "foto": "foto/box.jpg",
       "foto_kecil": "foto/kecil/box.webp",
       "posisi": "50% 45%",
@@ -117,7 +117,7 @@
     {
       "id": "tote-bag-livin-mandiri",
       "nama": "Tote bag custom Livin' by Mandiri",
-      "kategori": "Tote Bag & Handbag",
+      "kategori": "Hand bag & Tote bag",
       "foto": "foto/livin.jpg",
       "foto_kecil": "foto/kecil/livin.webp",
       "posisi": "55% 70%",
@@ -136,7 +136,7 @@
     {
       "id": "mug-motif-ayam-jago",
       "nama": "Mug custom motif ayam jago",
-      "kategori": "Mug, Gelas & Cangkir",
+      "kategori": "Gelas, Mug, & Cangkir",
       "foto": "foto/rooster.jpg",
       "foto_kecil": "foto/kecil/rooster.webp",
       "posisi": "",
@@ -155,7 +155,7 @@
     {
       "id": "lilin-souvenir-pernikahan",
       "nama": "Lilin souvenir pernikahan",
-      "kategori": "Aksesoris & Souvenir Lainnya",
+      "kategori": "Lain-lain",
       "foto": "foto/candle.jpg",
       "foto_kecil": "foto/kecil/candle.webp",
       "posisi": "55% 45%",
@@ -174,7 +174,7 @@
     {
       "id": "kipas-urologi-fk-kmk-ugm",
       "nama": "Kipas custom Urologi FK-KMK UGM",
-      "kategori": "Aksesoris & Souvenir Lainnya",
+      "kategori": "Lain-lain",
       "foto": "foto/urologi.jpg",
       "foto_kecil": "foto/kecil/urologi.webp",
       "posisi": "",
@@ -193,7 +193,7 @@
     {
       "id": "gantungan-kunci-pernikahan",
       "nama": "Gantungan kunci souvenir pernikahan",
-      "kategori": "Aksesoris & Souvenir Lainnya",
+      "kategori": "Lain-lain",
       "foto": "foto/key.jpg",
       "foto_kecil": "foto/kecil/key.webp",
       "posisi": "35% 50%",
@@ -212,7 +212,7 @@
     {
       "id": "notebook-dan-pulpen",
       "nama": "Notebook custom dengan pulpen",
-      "kategori": "Alat Tulis & Stationery",
+      "kategori": "Seminar Kit",
       "foto": "foto/smap.jpg",
       "foto_kecil": "foto/kecil/smap.webp",
       "posisi": "50% 60%",
@@ -269,7 +269,7 @@
     {
       "id": "cermin-dan-sachet-pernikahan",
       "nama": "Cermin dan sachet souvenir pernikahan",
-      "kategori": "Aksesoris & Souvenir Lainnya",
+      "kategori": "Lain-lain",
       "foto": "foto/mirror.jpg",
       "foto_kecil": "foto/kecil/mirror.webp",
       "posisi": "45% 50%",
@@ -307,7 +307,7 @@
     {
       "id": "bingkisan-anyaman-mug-enamel",
       "nama": "Bingkisan anyaman dan mug enamel",
-      "kategori": "Mug, Gelas & Cangkir",
+      "kategori": "Gelas, Mug, & Cangkir",
       "foto": "foto/woven.jpg",
       "foto_kecil": "foto/kecil/woven.webp",
       "posisi": "",
@@ -345,7 +345,7 @@
     {
       "id": "kipas-batik",
       "nama": "Kipas batik custom",
-      "kategori": "Aksesoris & Souvenir Lainnya",
+      "kategori": "Lain-lain",
       "foto": "foto/fan.jpg",
       "foto_kecil": "foto/kecil/fan.webp",
       "posisi": "",
@@ -364,7 +364,7 @@
     {
       "id": "kotak-hitam-dengan-tag",
       "nama": "Kotak hitam souvenir dengan tag",
-      "kategori": "Aksesoris & Souvenir Lainnya",
+      "kategori": "Lain-lain",
       "foto": "foto/tube.jpg",
       "foto_kecil": "foto/kecil/tube.webp",
       "posisi": "50% 40%",
