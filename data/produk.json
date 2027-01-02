@@ -13,6 +13,69 @@
         }
       ],
       "nama_en": "Transparent Umbrella"
+    },
+    {
+      "nama": "Payung Doff",
+      "kategori": "Payung",
+      "foto": "/foto/payung_lavender_terbuka_katalog_2.jpg",
+      "posisi": "50%",
+      "spesifikasi": [
+        {
+          "label": "Ukuran",
+          "nilai": "92 x 72 Cm",
+          "label_en": "Size",
+          "nilai_en": "92 x 72 Cm"
+        }
+      ],
+      "nama_en": "Matte Umbrella"
+    },
+    {
+      "nama": "Payung Lipat (Manual & Otomatis)",
+      "kategori": "Payung",
+      "posisi": "50%",
+      "spesifikasi": [
+        {
+          "label": "Diameter",
+          "nilai": "72 Cm",
+          "label_en": "Diameter",
+          "nilai_en": "72 Cm"
+        }
+      ],
+      "nama_en": "Folding Umbrella (Manual & Automatic)"
+    },
+    {
+      "nama": "Payung Lipat UV (Manual & Otomatis)",
+      "kategori": "Payung",
+      "posisi": "50%",
+      "spesifikasi": [
+        {
+          "label": "Diameter",
+          "nilai": "96 Cm",
+          "label_en": "Diameter",
+          "nilai_en": "96 Cm"
+        },
+        {
+          "label": "Lapisan",
+          "nilai": "Anti UV",
+          "label_en": "Layer",
+          "nilai_en": "Anti UV"
+        }
+      ],
+      "nama_en": "UV Folding Umbrella (Manual & Automatic)"
+    },
+    {
+      "nama": "Payung Golf (Manual & Otomatis)",
+      "kategori": "Payung",
+      "posisi": "50%",
+      "spesifikasi": [
+        {
+          "label": "Ukuran",
+          "nilai": "72 x 120 Cm",
+          "label_en": "Size",
+          "nilai_en": "72 x 120 Cm"
+        }
+      ],
+      "nama_en": "Golf Umbrella (Manual & Automatic)"
     }
   ]
 }
