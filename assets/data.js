@@ -37,12 +37,12 @@
     var pesan = WA + encodeURIComponent("Halo Souvenir Kenangan, saya tertarik dengan " + nm + ". Boleh minta info harga dan minimal pemesanannya?");
     var spek = (p.spesifikasi || []).filter(function(s){ return s && norm(s.nilai); });
     spek.forEach(function(s){ terj(s.label, s.label_en); terj(s.nilai, s.nilai_en); });
-    terj(nm, p.nama_en); terj(p.ket, p.ket_en); if (p.custom) terj("Bisa custom: " + p.custom, "Custom options: " + norm(p.custom_en)); terj(p.harga, p.harga_en);
-    return '<article class="produk" id="' + esc(p.id) + '" data-kategori="' + esc(k.slug) + '" data-nama-kategori="' + esc(k.nama) + '" data-cari="' + esc(p.cari) + '"' + (p.harga ? ' data-harga-teks="' + esc(p.harga) + '"' : "") + ">" +
+    terj(nm, p.nama_en); terj(p.ket, p.ket_en); if (p.custom) terj("Bisa custom: " + p.custom, "Custom options: " + norm(p.custom_en));
+    return '<article class="produk" id="' + esc(p.id) + '" data-kategori="' + esc(k.slug) + '" data-nama-kategori="' + esc(k.nama) + '" data-cari="' + esc(p.cari) + '"' + ">" +
       '<a class="foto" href="' + href + '" data-detail tabindex="-1" aria-hidden="true">' + gambar({ foto: p.foto, foto_kecil: p.foto_kecil, lebar: p.lebar, tinggi: p.tinggi, posisi: p.posisi, nama: nm }, "(max-width:820px) 50vw, 340px") + "</a>" +
       "<h3>" + esc(nm) + "</h3>" +
-      '<p class="ket">' + esc(p.ket) + "</p>" +
-      '<p class="custom">Bisa custom: ' + esc(p.custom) + "</p>" +
+      (norm(p.ket) ? '<p class="ket">' + esc(p.ket) + "</p>" : "") +
+      (norm(p.custom) ? '<p class="custom">Bisa custom: ' + esc(p.custom) + "</p>" : "") +
       (spek.length ? '<ul class="spek" hidden>' + spek.map(function(s){ return "<li><b>" + esc(s.label) + "</b><span>" + esc(s.nilai) + "</span></li>"; }).join("") + "</ul>" : "") +
       '<div class="aksi"><a class="btn garis kecil" href="' + href + '" data-detail aria-label="Detail ' + esc(nm) + '">Detail produk</a>' +
       '<a class="btn kecil" data-harga href="' + pesan + '" target="_blank" rel="noopener" aria-label="Tanya harga ' + esc(nm) + ' via WhatsApp">Tanya harga</a></div></article>';
@@ -59,13 +59,15 @@
       var saring = document.querySelector(".saring");
       if (saring) saring.innerHTML = '<button type="button" data-saring="semua" aria-pressed="true">Semua</button>' +
         g.daftar.map(function(c){ return '<button type="button" data-saring="' + esc(c.slug) + '" aria-pressed="false">' + esc(c.nama) + "</button>"; }).join("");
-      var jml = document.querySelector(".jumlah"); if (jml) jml.textContent = tampil.length + " produk";
+      var jml = document.querySelector(".jumlah"); if (jml) jml.textContent = tampil.length ? tampil.length + " produk" : "";
+      var ksg = document.querySelector(".kosong"); if (ksg && !tampil.length) ksg.hidden = false;
     }
 
     var rel = document.querySelector(".rel");
     if (rel && prod) {
       var unggul = tampil.filter(function(p){ return +p.urutan_beranda > 0; }).sort(function(a, b){ return a.urutan_beranda - b.urutan_beranda; });
-      if (unggul.length) rel.innerHTML = unggul.map(function(p){ var k = g.cari(p.kategori) || { nama: p.kategori || "", slug: slug(p.kategori) }; return kartu(p, k); }).join("");
+      rel.innerHTML = unggul.map(function(p){ var k = g.cari(p.kategori) || { nama: p.kategori || "", slug: slug(p.kategori) }; return kartu(p, k); }).join("");
+      if (!unggul.length) { var sek = rel.closest("section"); if (sek) sek.hidden = true; }
     }
 
     var ul = document.querySelector(".kategori ul");
