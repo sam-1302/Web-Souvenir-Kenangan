@@ -158,7 +158,7 @@
       "tinggi": 540
     },
     {
-      "nama": "Kipas batik custom",
+      "nama": "Kipas Batik custom",
       "kategori": "other",
       "foto": "/foto/fan.jpg",
       "urutan_beranda": 10,
@@ -167,12 +167,18 @@
       "tinggi": 540
     },
     {
-      "nama": "Kotak hitam souvenir dengan tag",
+      "nama": "Tumbler Bowling Custom",
       "kategori": "other",
       "foto": "/foto/tube.jpg",
       "foto_kecil": "/foto/kecil/tube.webp",
       "lebar": 720,
       "tinggi": 540
+    },
+    {
+      "nama": "Termos Set Custom (Baby Born)",
+      "kategori": "personal",
+      "foto": "/foto/Blue Baby Celebration Gift Set.jpg",
+      "urutan_beranda": 13
     }
   ]
 }
